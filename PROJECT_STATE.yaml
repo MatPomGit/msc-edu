@@ -1,10 +1,10 @@
 schema_version: 1
 template_version: 1.2.0
-project_id: REPLACE_PROJECT_ID
+project_id: msc-edu
 repository_type: manuscript
 programme: unassigned
-scientific_owner: REPLACE_OWNER
-updated: null
+scientific_owner: Mateusz Pomianek
+updated: 2026-12-18
 research_phase: concept
 ethics_status: not_assessed
 preregistration_status: not_registered
@@ -31,5 +31,5 @@ publication_tracks:
     doi: null
     preprint: null
 known_blockers:
-  - confirm_research_question_and_ethical_route
-next_action: freeze_protocol_before_collection
+  - verify_reference_tasks_and_ethical_route
+next_action: specify_anchor_tasks_and_decision_thresholds

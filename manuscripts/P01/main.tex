@@ -1,64 +1,114 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[english]{babel}
-\usepackage{lmodern}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Latin Modern Roman}
+\fi
+\usepackage[polish]{babel}
 \usepackage{amsmath,amssymb}
-\usepackage{booktabs,graphicx}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
 \usepackage[numbers]{natbib}
 \usepackage[hidelinks]{hyperref}
 
-% Generic draft. Switch to the verified journal class BEFORE submission.
-% MDPI: official MDPI class; Elsevier: elsarticle; Springer Nature: official template.
-% Do not copy publisher style files into public repositories without checking rights.
-\title{REPLACE: Research manuscript title}
+\title{Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego}
 \author{Mateusz Pomianek}
 \date{}
 
 \begin{document}
 \maketitle
+
 \begin{abstract}
-State the research question, methods, observed results and conclusions.
-No empirical data have been collected for this template.
+Praca przedstawia projekt metody oceny wskaźników i reguł decyzyjnych stosowanych w szkolnictwie wyższym. Punktem odniesienia jest rozwój studenta, a nie stopień wykonania procedury administracyjnej. Model rozdziela pokrycie treści pomiaru, niepewność oszacowania kompetencji i ryzyko niepoprawnej decyzji. Jako pierwsze zastosowanie zaproponowano porównanie reguły opartej na ocenie końcowej z regułą uzupełnioną o osobny dowód opanowania kompetencji. Obie reguły zostaną odniesione do niezależnego pomiaru transferu wiedzy w nowych zadaniach. Manuskrypt przedstawia projekt badania bez wyników empirycznych.
 \end{abstract}
 
-\noindent\textbf{Keywords:} REPLACE; REPLACE
+\noindent\textbf{Słowa kluczowe:} pomiar edukacyjny, metrologia, transfer wiedzy, ryzyko decyzji, szkolnictwo wyższe.
 
-\section{Introduction}
-Describe the research gap and hypotheses. Use verified references only.
+\section{Wprowadzenie}
+Pytanie o cel studiów ma dwa aspekty: motywację osoby podejmującej naukę i kompetencje, które kształcenie ma rozwinąć. Stopień końcowy może służyć ewidencji przebiegu studiów, ale sam nie pokazuje, jakie kompetencje student opanował ani jaki postęp osiągnął. W tej pracy osiągnięcie celu rozpatruje się jako profil obejmujący wiedzę, wykorzystanie jej w nowej sytuacji, samodzielne uczenie się oraz kompetencje społeczne i zawodowe. Nie sprowadza się go do jednej średniej. Dalszym celem jest samodzielne funkcjonowanie absolwenta w życiu zawodowym i społecznym: uczenie się w toku pracy, nawiązywanie współpracy, działanie w różnych kulturach organizacyjnych i komunikowanie własnych kompetencji. Zatrudnienie i przedsiębiorczość są możliwymi przejawami działania w określonym środowisku, nie bezpośrednim odczytem tego profilu.
 
-\section{Materials and Methods}
-Specify the protocol, ethics, instruments and reproducible analyses.
+Praca dyplomowa dostarcza przykładu innej formy oceny niż egzamin. W polskich studiach magisterskich jej pozytywna ocena jest jednym z warunków ukończenia studiów, a jej istotą jest samodzielne opracowanie zagadnienia.\footnote{Prawo o szkolnictwie wyższym i nauce, art.~76 ust.~1--3, \href{https://eli.gov.pl/eli/DU/2026/1362/ogl}{Dz.U. z 2026 r. poz.~1362}.} Nie stanowi to dowodu trafności konkretnej oceny pracy. Zasadą wykorzystaną w projekcie jest obserwacja sposobu opracowania rozwiązania, a nie odtwarzania znanej odpowiedzi.
 
-% Diagram source stays in figures/, not inside main.tex.
-% This is an illustrative placeholder, not an empirical result.
+Obowiązujące wymagania są przedmiotem badania. Porównanie reguł nie polega na sprawdzeniu, która lepiej odtwarza dotychczasowe decyzje, lecz na ocenie, która lepiej rozpoznaje opanowanie kompetencji w granicach dopuszczalnej niepewności. Wynik może uzasadnić utrzymanie reguły, zmianę zakresu jej użycia, uzupełnienie lub zastąpienie. Nie uprawnia do pominięcia obowiązujących wymogów podczas badania ani sam nie zmienia reguł uczelni.
+
+\section{Cele kształcenia i konstrukty pomiarowe}
+
+Cel kształcenia określa pożądaną zdolność do działania, jej zakres i warunki ujawnienia. Zapis „student zna metodę” nie wystarcza do zaprojektowania pomiaru. Trzeba ustalić, czy student ma rozpoznać zasadę, wyjaśnić ją, zastosować procedurę, wybrać ją spośród alternatyw czy zrewidować rozwiązanie, gdy zmienią się dane. Odróżnia się stan na wejściu, efekt bezpośrednio po nauczaniu, jego utrzymanie i wykorzystanie poza sytuacją ćwiczenia. Egzamin, praca dyplomowa czy obserwacja praktyki dostarczają dowodów o różnej bliskości względem tych celów. Projekt pomiaru wiąże model poznawczy, sytuacje wywołujące obserwowalne zachowania i regułę interpretacji dowodów.\footnote{National Research Council (2001), \emph{Knowing What Students Know}, rozdz.~2, \href{https://doi.org/10.17226/10019}{doi:10.17226/10019}. W dydaktyce związek celów, aktywności i oceny porządkuje podejście J.~Biggsa (1996), \href{https://doi.org/10.1007/BF00138871}{doi:10.1007/BF00138871}.}
+
+\paragraph{Wiedza dziedzinowa.}
+W modelu wiedza oznacza zasób znaczeń i sposobów postępowania, z których student potrafi korzystać w określonej dziedzinie. Jej składnik deklaratywny obejmuje fakty, pojęcia i relacje między nimi, proceduralny obejmuje wykonanie działań, a warunkowy dotyczy rozpoznania, kiedy i dlaczego dany sposób jest odpowiedni. Rozpoznanie prawidłowej odpowiedzi dostarcza innego rodzaju dowodu niż samodzielne odtworzenie, wyjaśnienie zależności albo poprawne wykonanie procedury. Przykładowe wskaźniki to trafność odpowiedzi na zróżnicowane pytania, poprawność wyjaśnienia pojęcia i jakość wykonania zadania o określonych warunkach pomocy. Wskaźniki odnoszą się do zakresu treści reprezentowanego przez zadania, nie do całej wiedzy studenta.
+
+\paragraph{Transfer, retencja i samoregulacja.}
+Transfer to zdolność wykorzystania wcześniejszej wiedzy lub sposobu rozumowania w nowej sytuacji. Rozpoznaje się go w zadaniu wymagającym połączenia znanych zasad w niećwiczonej konfiguracji albo uzupełnienia wiedzy ze źródeł, nie po samym fakcie, że student nie widział wcześniej pytania. Retencja oznacza dostępność wiedzy po ustalonym czasie. Ocenia się ją za pomocą równoważnych zadań po odroczeniu, z odnotowaniem ponownej ekspozycji na materiał. Samoregulacja obejmuje stawianie celu, planowanie, monitorowanie rozumienia i korektę strategii.\footnote{B.~J. Zimmerman (2002), \emph{Becoming a Self-Regulated Learner: An Overview}, \href{https://doi.org/10.1207/S15430421TIP4102_2}{doi:10.1207/S15430421TIP4102\_2}.} W zadaniu obserwuje się między innymi wybór źródeł, reakcję na sygnał błędu i uzasadnienie zmiany decyzji. Samoopis może uzupełnić te dane, ale nie zastępuje obserwacji zachowania. Trafne proszenie o pomoc może świadczyć o samoregulacji, a nie o jej braku.
+
+\paragraph{Kompetencje społeczne i zawodowe.}
+Współpraca, komunikacja, osąd zawodowy i odpowiedzialność odnoszą się do konkretnych zachowań. Obserwuje się na przykład, czy student potrafi podzielić pracę, uzasadnić decyzję przed odbiorcą lub rozpoznać i zakomunikować ograniczenia rozwiązania. Wskaźnikami mogą być opis wkładu, próbka komunikacji i niezależna ocena według rubryki. Wynik zespołu nie jest wynikiem każdej osoby w zespole. Zatrudnienie, wynagrodzenie czy założenie firmy są odległymi wynikami zależnymi także od otoczenia. Nie zastępują pomiaru kompetencji i nie wyznaczają jednej obowiązkowej ścieżki absolwenta.
+
+\section{Wskaźniki jakości nauczania}
+
+Jakość nauczania rozumie się jako profil właściwości praktyki dydaktycznej: spójność z celami, adekwatność zadań, jakość informacji zwrotnej, dostępność wsparcia i warunki udziału. Są to osobne aspekty procesu. Nie zakłada się, że wszystkie ujawniają jeden ukryty poziom jakości. \emph{Skuteczność nauczania} to odrębne pytanie o zmianę u studentów, którą można przypisać określonej praktyce w porównaniu z wiarygodną alternatywą. Nawet pomiar przed i po zajęciach nie izoluje wkładu wykładowcy: zmiana może zależeć od przygotowania studentów, samodzielnej pracy, innych zajęć i składu grupy. Identyfikacja skutku wymaga odpowiedniego porównania, np. przydziału grup do wariantów lub uzasadnionego projektu quasi-eksperymentalnego. Analizy oparte na losowym przydziale studentów do prowadzących pokazują też, dlaczego bieżący wynik i osiągnięcia w dalszych kursach należy rozpatrywać osobno.\footnote{S.~E. Carrell i J.~E. West (2010), \emph{Does Professor Quality Matter?}, \href{https://doi.org/10.1086/653808}{doi:10.1086/653808}.}
+
+Jednostką oceny procesu jest prowadzenie określonego modułu w danej grupie i edycji, a nie ogólna cecha osoby. Różnicę skuteczności można zdefiniować jako oczekiwaną różnicę w niezależnie mierzonym efekcie edukacyjnym, gdy tę samą populację objęłaby praktyka \(a\) albo \(b\). Tego kontrastu nie zastępuje różnica średnich ocen dwóch istniejących grup. W badaniu P01 nie estymuje się przyczynowego wkładu wykładowcy.
+
+Ankiety są źródłem informacji o tym, czego studenci doświadczają: jasności komunikacji, dostępności informacji zwrotnej czy organizacji zajęć. Globalna satysfakcja, oczekiwana ocena i odczuwana trudność mogą jednak mieszać się z oceną konkretnego zachowania prowadzącego. Brak odpowiedzi może zmieniać skład grupy respondentów. Hospitacja ocenia obserwowany fragment nauczania według zdefiniowanych kryteriów; jej niepewność zależy m.in. od doboru zajęć i oceniających. Audyt materiałów pozwala ustalić, jakie działania umożliwiono, ale nie czy studenci je wykonali i co dzięki nim osiągnęli. Czas przewidziany na konsultacje opisuje organizację dostępu, nie dostęp faktyczny. Dobór co najmniej kilku odrębnych źródeł ma ujawniać rozbieżności, a nie je ukrywać przez uśrednianie.
+
+\subsection{Wymagania jako źródło dowodów i element nauczania}
+
+Wejściówka, praca domowa, projekt i aktywność mają podwójną rolę. Wytwarzają obserwacje o studencie i mogą jednocześnie zmieniać jego kompetencje. Ten sam wynik wejściówki nie powinien więc zastępować niezależnego pomiaru trwałego efektu wejściówek. W określonych warunkach eksperymentalnych aktywne wydobywanie informacji z pamięci sprzyjało późniejszemu przypominaniu bardziej niż ponowne studiowanie. Takiego wyniku nie należy przenosić automatycznie na każdą kartkówkę, jej wagę w ocenie czy każdy rodzaj kompetencji.\footnote{H.~L. Roediger III i J.~D. Karpicke (2006), \emph{Test-Enhanced Learning}, \href{https://doi.org/10.1111/j.1467-9280.2006.01693.x}{doi:10.1111/j.1467-9280.2006.01693.x}. M.~A. McDaniel i in. (2011) badali krótki quiz z informacją zwrotną w nauczaniu szkolnym, nie akademickim: \href{https://doi.org/10.1037/a0021782}{doi:10.1037/a0021782}.}
+
+\begin{description}
+\item[Wejściówka.] Krótkie zadanie o niskiej stawce może ćwiczyć wydobywanie wiedzy i wskazać braki wymagające informacji zwrotnej. Wynik mierzy wybrane treści w konkretnej chwili. Presja czasu oraz obowiązkowa obecność mogą zmieniać znaczenie wyniku.
+\item[Praca domowa.] Pozwala powtórzyć procedurę i poprawić rozwiązanie po informacji zwrotnej. Sam fakt oddania pracy słabo dokumentuje uczenie się. Obserwację uzupełnia krótka weryfikacja indywidualna lub porównanie kolejnych prób. Dostęp do czasu, sprzętu i pomocy może zniekształcać porównania.
+\item[Projekt samodzielny.] Ujawnia tok rozwiązywania problemu, wybór źródeł i decyzje wykonawcze. Produkt ocenia się wraz z uzasadnieniem i zmianą po dodatkowej informacji. Jakość prezentacji nie powinna maskować braku kompetencji dziedzinowej.
+\item[Projekt grupowy.] Daje okazję do podziału pracy, uzgadniania priorytetów i integracji wkładu. Wynik zespołu jest wskaźnikiem wspólnego działania. Wniosek indywidualny wymaga dodatkowego dowodu, np. obrony decyzji lub odrębnego zadania.
+\item[Aktywność.] Wypowiedź, pytanie, pisemne uzasadnienie i korekta błędu mogą ujawniać rozumowanie. Liczba wypowiedzi nie odróżnia ich jakości od śmiałości i możliwości zabrania głosu. Warto dopuszczać równoważne formy udziału i oceniać treść, nie samą widoczność.
+\end{description}
+
+Preferencja łatwego zaliczenia, akceptacja wysiłku, poczucie uczenia się i zaobserwowany efekt to różne zmienne. Nie zakłada się, że wszyscy studenci wolą niższe wymagania. W eksperymencie na zajęciach z fizyki porównywane formy zajęć dały odmienne wyniki pomiaru uczenia się oraz subiektywnego poczucia uczenia się.\footnote{L.~Deslauriers i in. (2019), \emph{Measuring actual learning versus feeling of learning}, \href{https://doi.org/10.1073/pnas.1821936116}{doi:10.1073/pnas.1821936116}.} Wynik nie dowodzi, że niechęć do dowolnego zadania oznacza korzyść. Wymaganie jest uzasadnione, gdy wysiłek kieruje się na istotną operację poznawczą, a korzyść pojawia się na niezależnym pomiarze retencji albo transferu przy akceptowalnym obciążeniu i dostępności. Konsekwencje zwiększania wymagań są hipotezą do zbadania, a nie elementem definicji jakości.
+
+\section{Model pomiaru i decyzji}
+Niech \(\boldsymbol{\theta}_i(t)\) oznacza profil kompetencji studenta \(i\) w chwili \(t\), a \(Y_{ij}\) odczyt wskaźnika \(j\). Rozkład
+\[
+Y_{ij}\mid \boldsymbol{\theta}_i(t),c_i \sim
+p_j\bigl(\,\cdot\mid\boldsymbol{\theta}_i(t),c_i\bigr)
+\]
+opisuje zależność między odczytem, profilem kompetencji i kontekstem \(c_i\), w tym kierunkiem i modułem studiów. Nie zakłada się ciągłości skali ocen ani jednakowej zależności na różnych kierunkach. Porównania między kierunkami dotyczą tylko wymiarów ze zweryfikowanym wspólnym odniesieniem. Kompetencje dziedzinowe można raportować niezależnie.
+
+Dla niezależnej klasyfikacji odniesienia \(T\in\{0,1\}\) i decyzji reguły \(D_r\in\{0,1,?\}\) rozpatruje się osobno
+\[
+p^{+}_r(c)=\Pr(D_r=1\mid T=0,c),\qquad
+p^{-}_r(c)=\Pr(D_r=0\mid T=1,c).
+\]
+Znak zapytania oznacza odroczenie decyzji. Odroczenia są ujmowane osobno i pozostają w mianownikach odpowiednich prawdopodobieństw. Ocena ryzyka jest względna wobec odniesienia, nie wobec bezbłędnie znanej cechy. Koszt weryfikacji, niepewność odniesienia oraz różnice między grupami stanowią odrębne wyniki.
+
+\subsection{Trafność, błąd i niepewność}
+
+Wielkość zamierzoną określa się przez cechę, populację, zbiór zadań, czas oraz dopuszczalne warunki pomocy. Trafność dotyczy uzasadnienia konkretnej interpretacji wyniku i jego użycia. Rzetelny pomiar rozpoznawania poprawnych definicji nie uzasadnia wniosku o trafnym rozwiązywaniu nowych problemów. Przegląd treści sprawdza niedostateczne pokrycie konstruktu, a analiza zachowania i wyników pozwala ujawnić wpływy uboczne, np.~różnice w dostępie do narzędzi. Nie wszystkie niedostatki konstruktu da się wyrazić jako jeden składnik szumu.\footnote{M.~T. Kane (2013), \emph{Validating the Interpretations and Uses of Test Scores}, \href{https://doi.org/10.1111/jedm.12000}{doi:10.1111/jedm.12000}.}
+
+Niesystematyczna zmienność powtórzeń dotyczy precyzji. Systematyczne odchylenie może wynikać z reguł oceniania lub konstrukcji zadania, np.~gdy ocenianie w obrębie jednego modułu faworyzuje płynność prezentacji mimo identycznego rozwiązania problemu. Powtarzalność oszacowania nie chroni przed takim obciążeniem. Skalę cechy latentnej wyznaczają model i zadania kotwiczące; osobna standaryzacja w każdej grupie nie tworzy wspólnej skali.
+
+W najprostszym zapisie klasycznej teorii testu \(X=T_X+E\), gdzie \(T_X\) jest oczekiwanym wynikiem osoby przy hipotetycznych powtórzeniach danej procedury, a nie pełnym poziomem kompetencji. Dla kategorii ocen zachowuje się porządek bez założenia równych odstępów. Jeżeli liczba obserwacji i struktura danych to uzasadnią, model odpowiedzi na zadania pozwoli oszacować precyzję zależną od poziomu cechy. Przy ocenie wykonania potrzebne są powtórzenia na więcej niż jednym zadaniu oraz niezależne oceny części tych samych prac. Pozwala to odróżnić wpływ doboru zadania, oceniającego i interakcji osoby z zadaniem. Bez takiego projektu nie da się wiarygodnie przypisać rozrzutu poszczególnym źródłom.\footnote{R.~L. Brennan (2001), \emph{Generalizability Theory}, \href{https://doi.org/10.1007/978-1-4757-3456-0}{doi:10.1007/978-1-4757-3456-0}.}
+
+Po uzasadnieniu wspólnej skali porównuje się oszacowanie \(\hat{\theta}_{ij}\) z niezależnym wynikiem odniesienia \(z_i\): \(e_{ij}=\hat{\theta}_{ij}-z_i\). Średnia różnica opisuje obciążenie względem odniesienia, a np.~średnia różnica bezwzględna skalę rozbieżności. Obie zależą od badanego kontekstu. Odchylenie od krzywej dopasowanej do tych samych danych jest resztą dopasowania, nie walidacją błędu cechy latentnej. Niepewność odniesienia trzeba zachować w rachunku: dla różnicy wariancje składowych sumują się po odjęciu podwojonej kowariancji. Przy porównaniu wyniku przed i po kształceniu znaczenie ma również zależność między oboma oszacowaniami. Metrologiczne rozróżnienie błędu względem odniesienia i niepewności wyniku służy uporządkowaniu analizy, nie ustanawia wzorca fizycznego dla kompetencji.\footnote{JCGM, \emph{International Vocabulary of Metrology}, §~2.16 i 2.26, \href{https://www.bipm.org/en/doi/10.59161/jcgm200-2012}{VIM}; JCGM, \emph{Developing and Using Measurement Models}, \href{https://www.bipm.org/en/doi/10.59161/jcgmgum-6-2020}{GUM-6}.}
+
+Przedział niepewności średniej grupy nie jest przedziałem predykcji dla pojedynczej osoby. Przy decyzjach progowych ocenia się także fałszywe potwierdzenie, fałszywą odmowę i odroczenie decyzji. Progi i dopuszczalne ryzyko wynikają z konsekwencji błędu, a nie z chęci zachowania dotychczasowych decyzji.\footnote{JCGM (2012), \emph{The Role of Measurement Uncertainty in Conformity Assessment}, \href{https://www.bipm.org/en/doi/10.59161/JCGM106-2012}{JCGM 106}.} Porównania między kierunkami lub w czasie wymagają wykazania, iż zadania kotwiczące podtrzymują tę samą interpretację i porównywalną skalę. Bez tego raportuje się wyniki w obrębie kontekstów zamiast wymuszać wspólny ranking.
+
+\section{Projekt badania}
+W pierwszym zastosowaniu porówna się ocenę końcową z wariantem wymagającym dodatkowego dowodu z zadania praktycznego, a dla przypadków granicznych również osobnej weryfikacji. Wspólnym punktem odniesienia będzie niezależny zestaw zadań transferowych ocenianych bez znajomości wyników obu reguł. Zadania odniesienia wymagają rozpoznania niećwiczonego problemu, zdobycia potrzebnej wiedzy ze źródeł, wykonania i uzasadnienia rozwiązania oraz jego korekty po otrzymaniu nowych informacji. Dokumentuje się tok pracy, nie tylko efekt końcowy. Zadania wykorzystane do podjęcia decyzji nie znajdą się w zestawie odniesienia. Porównanie będzie prowadzone równolegle, bez zmiany oficjalnych ocen. Granice dopuszczalnych błędów oraz zasady przenoszenia wyniku między kontekstami zostaną ustalone przed analizą potwierdzającą.
+
 \input{figures/study-workflow.tex}
 
-\section{Results}
-\textbf{NOT\_COLLECTED.} No statistical results are claimed.
+\section{Zakres interpretacji}
+Porównanie z odniesieniem pozwoli ocenić zasadność określonej interpretacji wskaźnika i ryzyko podjętych przy jego użyciu decyzji. Ani test, ani krótkie zadanie autentyczne nie mierzą bezpośrednio funkcjonowania absolwenta w życiu zawodowym i społecznym. Taka interpretacja wymagałaby odrębnej obserwacji podłużnej i uwzględnienia kontekstu. Porównanie nie wykaże też, czy egzekwowanie reguły zmienia motywację, strategie uczenia się lub osiągnięcia. Ocena takiego skutku wymaga odrębnego projektu porównującego warunki wdrożenia. Polski kontekst wyznacza przypadek zastosowania metody, nie zakres bezwarunkowego uogólnienia jej wyników.
 
-\section{Discussion}
-Interpret only observed and validated data; disclose limitations.
-
-\section{Conclusions}
-Conclusions are withheld until empirical results are available.
-
-\section*{Data Availability Statement}
-NOT\_COLLECTED. Data access and participant privacy require a documented decision.
-
-\section*{Author Contributions}
-REPLACE with verified contributions of actual co-authors.
-
-\section*{Funding}
-REPLACE with verified funding or an accurate no-funding statement.
-
-\section*{Conflicts of Interest}
-REPLACE with the verified declaration.
-
-% Zotero / Better BibTeX Keep updated -> references.bib (no invented citations).
-% Use \citep{citationKey} / \citet{citationKey} with verified sources.
+% Odsyłacze w szkicu podano w przypisach. Po eksporcie Better BibTeX
+% włączyć poniższy blok i zastąpić przypisy cytowaniami z bazy.
+\iffalse
 \bibliographystyle{plainnat}
 \bibliography{references}
+\fi
 \end{document}

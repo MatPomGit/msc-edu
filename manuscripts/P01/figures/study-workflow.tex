@@ -1,20 +1,20 @@
-% Example schematic only. Replace/remove before journal submission.
-% TikZ drawing source is deliberately external to main.tex.
-% The main document owns \usepackage{tikz} and \usetikzlibrary{arrows.meta}.
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[
-  every node/.style={draw, rounded corners=2pt, align=center,
-                     font=\small, minimum height=9mm, minimum width=27mm},
+  every node/.style={draw, align=center, font=\small,
+                    minimum height=11mm, text width=32mm},
   >={Stealth[length=2mm]}
 ]
-\node (protocol) at (0,0) {Protocol};
-\node (acquisition) at (3.5,0) {Acquisition};
-\node (analysis) at (7,0) {Analysis};
-\draw[->] (protocol) -- (acquisition);
-\draw[->] (acquisition) -- (analysis);
+\node (goal) at (0,0) {Cel\\rozwoju studenta};
+\node (rules) at (4.1,1.05) {Reguła zastana\\i alternatywna};
+\node (reference) at (4.1,-1.05) {Niezależne\\odniesienie};
+\node (risk) at (8.2,0) {Błąd decyzji,\\odroczenie i koszt};
+\draw[->] (goal.east) -- (rules.west);
+\draw[->] (goal.east) -- (reference.west);
+\draw[->] (rules.east) -- (risk.west);
+\draw[->] (reference.east) -- (risk.west);
 \end{tikzpicture}
-\caption{Illustrative workflow schematic. Replace with a verified figure
-appropriate to the study before submission; not an empirical result.}
-\label{fig:example-study-workflow}
+\caption{Schemat procedury. Cel określa przedmiot decyzji i pomiaru
+odniesienia. Reguły oceniono by względem tego samego odniesienia.}
+\label{fig:study-workflow}
 \end{figure}

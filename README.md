@@ -1,14 +1,16 @@
-# [Tytuł projektu badawczego]
+# MSC-EDU: pomiar efektów kształcenia akademickiego
 
-**Typ:** samodzielny projekt manuskryptowy `msc-*`  
-**Program:** `arc-neuro` / `arc-ai` / `arc-xr` / `arc-robo` (wybrać jeden główny)  
-**Status:** planowany; brak wyników empirycznych  
-**Wersja szablonu:** 1.2.0  
-**Autor podstawowy:** Mateusz Pomianek (pozostaje w każdym projekcie); dodatkowi współautorzy: opcjonalnie, po potwierdzeniu wkładu
+**Typ:** samodzielny projekt manuskryptowy `msc-*`
+**Program:** samodzielny projekt `msc-edu`
+**Status:** planowany; brak wyników empirycznych
+**Wersja szablonu:** 1.2.0
+**Właściciel naukowy:** Mateusz Pomianek
 
 ## Cel i wkład naukowy
 
-Opisz główne pytanie, wkład, populację/zestaw danych i ograniczenia. Nie traktuj tytułu roboczego ani planowanych wyników jako dowodu.
+MSC-EDU bada, czy wskaźniki i reguły stosowane na uczelniach dostarczają podstaw do wnioskowania o rozwoju studenta. Punktem odniesienia są cele kształcenia i dowody dotyczące ich realizacji, a nie zgodność z obowiązującą procedurą. Wymogi administracyjne są przedmiotem oceny. Etyka, prawo i ochrona danych wyznaczają granice prowadzenia badania.
+
+Opracowywana metoda ma wskazywać, kiedy regułę warto zachować, ograniczyć do określonej funkcji, uzupełnić lub zastąpić. Odległym celem jest samodzielne i odpowiedzialne funkcjonowanie absolwenta w zawodzie oraz życiu społecznym. Pierwsze zastosowanie dotyczy decyzji o opanowaniu kompetencji na różnych kierunkach, porównywanych z [autentycznymi zadaniami odniesienia](research/reference-tasks.md), a nie z kolejnym egzaminem testowym. Polskie uczelnie są kontekstem zastosowania, nie podstawą do wniosku o całym systemie bez odpowiedniej próby.
 
 **Kanoniczny format artykułów:** LaTeX (`manuscripts/P01/main.tex`, `references.bib`); QMD/Markdown tylko jako jawnie skonfigurowane alternatywy. Rysunki TikZ zapisuj w osobnych plikach `manuscripts/P01/figures/*.tex` i dołączaj przez `\input{figures/nazwa.tex}`; nie umieszczaj środowisk `tikzpicture` w `main.tex`. Przed zgłoszeniem przełącz na oficjalny profil czasopisma. Zasady: [formaty redakcyjne](docs/journal-formats.md).
 
@@ -16,7 +18,7 @@ Opisz główne pytanie, wkład, populację/zestaw danych i ograniczenia. Nie tra
 
 | ID | Tytuł roboczy | Stan | Źródło |
 | --- | --- | --- | --- |
-| P01 | [Tytuł] | concept | [manuscripts/P01/README.md](manuscripts/P01/README.md) |
+| P01 | Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego | concept | [manuscripts/P01/README.md](manuscripts/P01/README.md) |
 
 ## Badanie i reprodukowalność
 
@@ -43,9 +45,6 @@ python -m unittest discover -s tests -v
 python scripts/validate_repository.py --root . --phase publish
 ```
 
-## Audyt wzorca
-
-Zidentyfikowane braki, priorytety oraz kryteria akceptacji: [audyt z 2026-11-19](reviews/2026-11-19-template-audit.md). Publiczne repozytoria korzystają z izolowanego, odczytowego workflow CI. Kompilacja pełnego LaTeX wymaga osobnego, zweryfikowanego środowiska.
 
 ## Własność i licencja
 
