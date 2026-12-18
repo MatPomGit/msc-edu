@@ -2,6 +2,10 @@
 
 **Wersja robocza:** 0.1.0. **Stan:** koncepcja przed zamrożeniem; `NOT_COLLECTED`. Dokument nie stanowi zgody na rekrutację, dostęp do dokumentacji studenckiej ani wdrożenie nowej reguły.
 
+## Zakres dalszego badania
+
+Poniższy projekt porównania reguł z udziałem studentów pozostaje możliwym dalszym etapem. W pierwszej wersji artykułu planuje się analizę dostępnych danych zastanych i symulacje zgodnie z D007 w [rejestrze decyzji](decisions.md). Nie są one równoznaczne z realizacją opisanego niżej pomiaru ani walidacją indywidualnych decyzji. Zbiór danych i szczegółowy plan analizy zastanej wymagają osobnego opracowania; wyniki pozostają `NOT_COLLECTED`.
+
 ## Pytanie i zakres
 
 W jakim stopniu obowiązujące reguły wnioskowania z ocen i punktacji pozwalają rozpoznać opanowanie istotnej kompetencji oraz czy alternatywna reguła zmniejsza ryzyko niepoprawnej decyzji w różnych kontekstach akademickich? Pierwszy przypadek obejmuje **transfer wiedzy do niećwiczonych zadań**. Oceny ankietowe i dostępność konsultacji ilustrują szersze zastosowania; same nie są alternatywnymi pomiarami transferu.

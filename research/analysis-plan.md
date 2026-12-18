@@ -2,6 +2,10 @@
 
 **Stan:** szkic przed prerejestracją. Dane empiryczne: `NOT_COLLECTED`.
 
+## Zakres dokumentu
+
+Poniższe estymandy dotyczą możliwego przyszłego badania z udziałem studentów. Zgodnie z D007 pierwsze zastosowanie w artykule ma wykorzystywać dostępne dane zastane oraz osobno oznaczone symulacje. Dobór zmiennych i plan analizy danych zastanych wymagają opracowania po rozpoznaniu zbioru; nie należy przypisywać im poniższych estymandów bez odpowiednich danych indywidualnych i odniesienia.
+
 ## Estymandy
 
 Dla każdej reguły, kompetencji i kontekstu oszacować:
