@@ -2,11 +2,11 @@
 
 **Status:** concept. **Język:** polski. **Właściciel naukowy:** Mateusz Pomianek. **Dane:** NOT_COLLECTED.
 
-**Pytanie:** Z jakim ryzykiem bieżące reguły rozpoznają opanowanie kompetencji i kiedy alternatywa zmniejsza to ryzyko w różnych kontekstach?
+**Pytanie:** Jak oceniać wskaźniki i reguły w odniesieniu do celów kształcenia, ich niepewności oraz warunków działania?
 
 **Podstawa teoretyczna:** cele kształcenia, wiedza i transfer, jakość procesu i skuteczność nauczania, trafność interpretacji, błąd względem odniesienia i niepewność. Zweryfikowane odsyłacze w szkicu podano w przypisach do czasu importu i eksportu bibliografii z Zotero.
 
-**Planowany wkład:** odtwarzalna procedura wyznaczania granic stosowalności wskaźnika oraz porównanie dwóch reguł względem wspólnego odniesienia. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md). Projekt pomiaru odniesienia opisano w [zadaniach autentycznych](../../research/reference-tasks.md).
+**Planowany wkład:** ramy oceny granic stosowalności wskaźnika i decyzji oraz pierwsza ilustracja na dostępnych danych zastanych i symulacjach. Porównanie reguł względem niezależnego odniesienia pozostaje możliwym dalszym badaniem. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md). Projekt pomiaru odniesienia opisano w [zadaniach autentycznych](../../research/reference-tasks.md).
 
 Źródło tekstu: [main.tex](main.tex). Bibliografia: [references.bib](references.bib). Wyniki wypełniać tylko na podstawie identyfikowalnych, wygenerowanych artefaktów i rejestru dowodów. Cytowania sprawdzać w pełnym tekście źródeł. Nie traktować planów ani danych syntetycznych jako wyników empirycznych.
 
