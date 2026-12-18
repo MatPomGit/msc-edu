@@ -31,4 +31,4 @@ publication_tracks:
     doi: null
     preprint: null
 known_blockers: []
-next_action: integrate_results_check_sources_and_typesetting
+next_action: complete_zotero_export_and_review_bibliography
