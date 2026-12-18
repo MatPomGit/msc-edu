@@ -11,5 +11,7 @@
 | 2026-12-18 | D007 | Pierwsze zastosowanie P01: analiza dostępnych danych zastanych i symulacje; badanie z zadaniami studentów pozostaje odrębnym możliwym etapem | Dyspozycja właściciela; dobór danych i zakres analiz wymagają sprawdzenia | przyjęta |
 | 2026-12-18 | D008 | Wstępny wybór ELA, wskaźniki absolwentów na poziomie uczelni; poziom kierunku jako alternatywa | Udostępniane pliki i metodyka ELA; zawartość CSV i słownika pozostaje do weryfikacji | proponowana |
 
+| 2026-12-18 | D009 | Studium opisowe: dane uczelni ELA dostarczone przez właściciela, wstępnie rocznik 2023, studia II stopnia i pierwszy rok po dyplomie | Lokalny odczyt CSV i słownika, 283 wiersze z liczbowymi WWZ/WWB; dobór eksploracyjny, mianowniki i prawa redystrybucji do doprecyzowania | przyjęta |
+
 
 Zmiany metod, wersji lub progów po zamrożeniu wymagają opisu przyczyn, czasu podjęcia i skutków dla interpretacji.
