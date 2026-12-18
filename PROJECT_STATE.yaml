@@ -31,4 +31,4 @@ publication_tracks:
     doi: null
     preprint: null
 known_blockers: []
-next_action: analyze_ela_and_sensitivity
+next_action: run_model_simulations
