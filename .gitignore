@@ -32,3 +32,9 @@ dist/
 # Lokalna baza i rozszerzenia Zotero nie należą do repozytorium.
 zotero.sqlite*
 *.xpi
+manuscripts/P01/main.aux
+manuscripts/P01/main.fdb_latexmk
+manuscripts/P01/main.fls
+manuscripts/P01/main.log
+manuscripts/P01/main.out
+manuscripts/P01/main.synctex.gz
