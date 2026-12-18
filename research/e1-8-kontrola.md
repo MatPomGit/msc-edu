@@ -30,3 +30,10 @@ Sprawdzono stronę wydawcy lub instytucji i dostępny opis publikacji. Tabela ni
 2. Zweryfikować wszystkie pozostałe przypisy i teksty źródłowe, metadane APA 7, aktualność podstawy prawnej oraz pochodzenie i definicje danych ELA.
 3. Obejrzeć PDF strona po stronie: poprawna kompilacja nie jest kontrolą wizualną. Sprawdzić tabelę i łamanie wzorów, liczbę stron względem wybranego czasopisma i ewentualne ostrzeżenia składu.
 4. Przeprowadzić niezależny przegląd merytoryczny, szczególnie modeli pomiarowych i zakresu interpretacji porównań ELA. Bez tych kroków wersja pozostaje robocza.
+
+## Przegląd E1.9
+
+- `research/p01-doi.txt` zawiera 25 DOI wyodrębnionych z przypisów i odnośników JCGM. Lista służy przygotowaniu kolekcji Zotero, nie jest kompletną bibliografią ani potwierdzeniem poprawności wszystkich metadanych. Źródła bez DOI, w tym Lord (1952), Holland i Wainer (1993), dokumenty ELA, PRz, EROD i akt prawny, wymagają osobnych rekordów.
+- Kontrola Zotero Desktop: profil nieodnaleziony, lokalne API i connector niedostępne. Nie utworzono kolekcji ani eksportu Better BibTeX; brak podstaw do ustawienia statusu synchronizacji jako skonfigurowanego.
+- PDF z commit `54bc8a8c8e9335bd78e538f472313fc2e22103a8`: 28 stron, kompilacja zakończona powodzeniem. Przejrzano miniatury wszystkich stron oraz powiększenia stron 1, 5, 18 i 28. Na stronie 5 stwierdzono nachodzenie tekstu w tabeli; zmieniono skład tabeli, a efekt wymaga ponownego sprawdzenia na aktualnym PDF. Łamanie wzoru dominacji na stronie 18 było czytelne.
+- Na stronie 28 brak końcowego wykazu literatury: jest to konsekwencja nieuzupełnionej bibliografii. Nie zatwierdza się zgodności z APA 7 ani gotowości do zgłoszenia. Nie wskazano docelowego czasopisma i jego limitu stron; nie wykonano niezależnej recenzji.
