@@ -30,6 +30,5 @@ publication_tracks:
     status: concept
     doi: null
     preprint: null
-known_blockers:
-  - verify_reference_tasks_and_ethical_route
-next_action: specify_anchor_tasks_and_decision_thresholds
+known_blockers: []
+next_action: define_construct_indicator_map
