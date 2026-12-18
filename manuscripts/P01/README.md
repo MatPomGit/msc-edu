@@ -1,14 +1,18 @@
-# Manuskrypt P01
+# MSC-EDU-P01: Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego
 
-**Status:** concept. **Główne pytanie:** do uzupełnienia. **Kontrybucja:** do uzupełnienia. **Zbiór danych:** NOT_COLLECTED.
+**Status:** concept. **Język:** polski. **Właściciel naukowy:** Mateusz Pomianek. **Dane:** NOT_COLLECTED.
+
+**Pytanie:** Z jakim ryzykiem bieżące reguły rozpoznają opanowanie kompetencji i kiedy alternatywa zmniejsza to ryzyko w różnych kontekstach?
+
+**Planowany wkład:** odtwarzalna procedura wyznaczania granic stosowalności wskaźnika oraz porównanie dwóch reguł względem wspólnego odniesienia. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md).
 
 Źródło tekstu: [main.tex](main.tex). Bibliografia: [references.bib](references.bib). Wyniki wypełniać tylko na podstawie identyfikowalnych, wygenerowanych artefaktów i rejestru dowodów. Cytowania sprawdzać w pełnym tekście źródeł. Nie traktować planów ani danych syntetycznych jako wyników empirycznych.
 
-**Profil:** `generic-latex`; przełącz na oficjalny szablon wydawcy przed zgłoszeniem. Dokument `main.tex` to kanoniczne źródło. QMD jest opcjonalnym formatem alternatywnym, nie drugim niezależnym manuskryptem. 
+**Profil:** `generic-latex`; przełącz na oficjalny szablon wydawcy przed zgłoszeniem. Dokument `main.tex` to kanoniczne źródło. QMD jest opcjonalnym formatem alternatywnym, nie drugim niezależnym manuskryptem.
 
 ## Rysunki
 
-Rysunki TikZ znajdują się wyłącznie w [figures/](figures/README.md). W `main.tex` umieszczaj jedynie odwołania, np. `\input{figures/study-workflow.tex}`. Każdy rysunek ma osobny podpis i etykietę; przykład jest schematem demonstracyjnym, nie wynikiem empirycznym.
+Rysunki TikZ znajdują się wyłącznie w [figures/](figures/README.md). W `main.tex` umieszczaj jedynie odwołania, np. `\input{figures/study-workflow.tex}`. Każdy rysunek ma osobny podpis i etykietę; rysunek jest schematem planowanej procedury, nie wynikiem empirycznym.
 
 ## Zotero
 

@@ -1,64 +1,56 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[english]{babel}
+\usepackage[polish]{babel}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb}
-\usepackage{booktabs,graphicx}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
 \usepackage[numbers]{natbib}
 \usepackage[hidelinks]{hyperref}
 
-% Generic draft. Switch to the verified journal class BEFORE submission.
-% MDPI: official MDPI class; Elsevier: elsarticle; Springer Nature: official template.
-% Do not copy publisher style files into public repositories without checking rights.
-\title{REPLACE: Research manuscript title}
+\title{Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego}
 \author{Mateusz Pomianek}
 \date{}
 
 \begin{document}
 \maketitle
+
 \begin{abstract}
-State the research question, methods, observed results and conclusions.
-No empirical data have been collected for this template.
+Praca przedstawia projekt metody oceny wskaźników i reguł decyzyjnych stosowanych w szkolnictwie wyższym. Punktem odniesienia jest rozwój studenta, a nie stopień wykonania procedury administracyjnej. Model rozdziela pokrycie treści pomiaru, niepewność oszacowania kompetencji i ryzyko niepoprawnej decyzji. Jako pierwsze zastosowanie zaproponowano porównanie reguły opartej na ocenie końcowej z regułą uzupełnioną o osobny dowód opanowania kompetencji. Obie reguły zostaną odniesione do niezależnego pomiaru transferu wiedzy w nowych zadaniach. Manuskrypt przedstawia projekt badania bez wyników empirycznych.
 \end{abstract}
 
-\noindent\textbf{Keywords:} REPLACE; REPLACE
+\noindent\textbf{Słowa kluczowe:} pomiar edukacyjny, metrologia, transfer wiedzy, ryzyko decyzji, szkolnictwo wyższe.
 
-\section{Introduction}
-Describe the research gap and hypotheses. Use verified references only.
+\section{Wprowadzenie}
+Pytanie o cel studiów ma dwa aspekty: motywację osoby podejmującej naukę i kompetencje, które kształcenie ma rozwinąć. Stopień końcowy może służyć ewidencji przebiegu studiów, ale sam nie pokazuje, jakie kompetencje student opanował ani jaki postęp osiągnął. W tej pracy osiągnięcie celu rozpatruje się jako profil obejmujący wiedzę, wykorzystanie jej w nowej sytuacji, samodzielne uczenie się oraz kompetencje społeczne i zawodowe. Nie sprowadza się go do jednej średniej.
 
-\section{Materials and Methods}
-Specify the protocol, ethics, instruments and reproducible analyses.
+Obowiązujące wymagania są przedmiotem badania. Porównanie reguł nie polega na sprawdzeniu, która lepiej odtwarza dotychczasowe decyzje, lecz na ocenie, która lepiej rozpoznaje opanowanie kompetencji w granicach dopuszczalnej niepewności. Wynik może uzasadnić utrzymanie reguły, zmianę zakresu jej użycia, uzupełnienie lub zastąpienie. Nie uprawnia do pominięcia obowiązujących wymogów podczas badania ani sam nie zmienia reguł uczelni.
 
-% Diagram source stays in figures/, not inside main.tex.
-% This is an illustrative placeholder, not an empirical result.
+\section{Model pomiaru i decyzji}
+Niech \(\boldsymbol{\theta}_i(t)\) oznacza profil kompetencji studenta \(i\) w chwili \(t\), a \(Y_{ij}\) odczyt wskaźnika \(j\). Rozkład
+\[
+Y_{ij}\mid \boldsymbol{\theta}_i(t),c_i \sim
+p_j\bigl(\,\cdot\mid\boldsymbol{\theta}_i(t),c_i\bigr)
+\]
+opisuje zależność między odczytem, profilem kompetencji i kontekstem \(c_i\), w tym kierunkiem i modułem studiów. Nie zakłada się ciągłości skali ocen ani jednakowej zależności na różnych kierunkach. Porównania między kierunkami dotyczą tylko wymiarów ze zweryfikowanym wspólnym odniesieniem. Kompetencje dziedzinowe można raportować niezależnie.
+
+Dla niezależnej klasyfikacji odniesienia \(T\in\{0,1\}\) i decyzji reguły \(D_r\in\{0,1,?\}\) rozpatruje się osobno
+\[
+p^{+}_r(c)=\Pr(D_r=1\mid T=0,c),\qquad
+p^{-}_r(c)=\Pr(D_r=0\mid T=1,c).
+\]
+Znak zapytania oznacza odroczenie decyzji. Odroczenia są ujmowane osobno i pozostają w mianownikach odpowiednich prawdopodobieństw. Ocena ryzyka jest względna wobec odniesienia, nie wobec bezbłędnie znanej cechy. Koszt weryfikacji, niepewność odniesienia oraz różnice między grupami stanowią odrębne wyniki.
+
+\section{Projekt badania}
+W pierwszym zastosowaniu porówna się ocenę końcową z wariantem wymagającym dodatkowego dowodu z zadania praktycznego, a dla przypadków granicznych również osobnej weryfikacji. Wspólnym punktem odniesienia będzie niezależny zestaw zadań transferowych ocenianych bez znajomości wyników obu reguł. Zadania wykorzystane do podjęcia decyzji nie znajdą się w zestawie odniesienia. Porównanie będzie prowadzone równolegle, bez zmiany oficjalnych ocen. Granice dopuszczalnych błędów oraz zasady przenoszenia wyniku między kontekstami zostaną ustalone przed analizą potwierdzającą.
+
 \input{figures/study-workflow.tex}
 
-\section{Results}
-\textbf{NOT\_COLLECTED.} No statistical results are claimed.
+\section{Zakres interpretacji}
+Porównanie z odniesieniem pozwoli ocenić zasadność określonej interpretacji wskaźnika i ryzyko podjętych przy jego użyciu decyzji. Samo nie wykaże, czy egzekwowanie reguły zmienia motywację, strategie uczenia się lub osiągnięcia. Ocena takiego skutku wymaga odrębnego projektu porównującego warunki wdrożenia. Polski kontekst wyznacza przypadek zastosowania metody, nie zakres bezwarunkowego uogólnienia jej wyników.
 
-\section{Discussion}
-Interpret only observed and validated data; disclose limitations.
-
-\section{Conclusions}
-Conclusions are withheld until empirical results are available.
-
-\section*{Data Availability Statement}
-NOT\_COLLECTED. Data access and participant privacy require a documented decision.
-
-\section*{Author Contributions}
-REPLACE with verified contributions of actual co-authors.
-
-\section*{Funding}
-REPLACE with verified funding or an accurate no-funding statement.
-
-\section*{Conflicts of Interest}
-REPLACE with the verified declaration.
-
-% Zotero / Better BibTeX Keep updated -> references.bib (no invented citations).
-% Use \citep{citationKey} / \citet{citationKey} with verified sources.
+% Bibliografia jest eksportowana z Zotero/Better BibTeX po weryfikacji źródeł.
 \bibliographystyle{plainnat}
 \bibliography{references}
 \end{document}

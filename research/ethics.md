@@ -9,3 +9,7 @@ Przed rekrutacją ustal: właściwą instytucję i komisję, tryb przeglądu, nu
 | Ocena etyczna | NOT_ASSESSED | Nie ustalono |
 | Zgody/RODO | NOT_ASSESSED | Nie ustalono |
 | Prawa do kwestionariuszy | NOT_ASSESSED | Nie ustalono |
+
+## Granice projektu porównawczego
+
+Do uzgodnienia: rekrutacja niezależna od oceny, brak wpływu odmowy udziału na studia, rozdzielenie roli wykładowcy od dostępu do danych badawczych oraz opóźniony dostęp do wyników jednostkowych lub jego wykluczenie. Analiza równoległa nie zmienia ocen ani realnych decyzji administracyjnych. Przed powiązaniem ocen z zadaniami badawczymi należy ustalić uprawnienia, podstawę dostępu i zasady pseudonimizacji poza Git. Publiczny PR zawiera wyłącznie opis metody, bez danych jednostkowych, umów lub korespondencji.
