@@ -9,5 +9,7 @@
 | 2026-12-18 | D005 | Cel odległy to samodzielne działanie zawodowe i społeczne. Próba praktyczna jest przybliżeniem, nie zamiennikiem tego celu | Ustalenie właściciela projektu MSC-EDU | przyjęta |
 | 2026-12-18 | D006 | Dwa pilotażowe scenariusze obejmują nowy problem, pozyskanie wiedzy, wykonanie i aktualizację po nowych danych | Projekt zadań odniesienia; bez wdrożenia i zebranych danych | proponowana |
 | 2026-12-18 | D007 | Pierwsze zastosowanie P01: analiza dostępnych danych zastanych i symulacje; badanie z zadaniami studentów pozostaje odrębnym możliwym etapem | Dyspozycja właściciela; dobór danych i zakres analiz wymagają sprawdzenia | przyjęta |
+| 2026-12-18 | D008 | Wstępny wybór ELA, wskaźniki absolwentów na poziomie uczelni; poziom kierunku jako alternatywa | Udostępniane pliki i metodyka ELA; zawartość CSV i słownika pozostaje do weryfikacji | proponowana |
+
 
 Zmiany metod, wersji lub progów po zamrożeniu wymagają opisu przyczyn, czasu podjęcia i skutków dla interpretacji.
