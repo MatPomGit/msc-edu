@@ -56,6 +56,54 @@ Jednostką oceny procesu jest prowadzenie określonego modułu w danej grupie i 
 
 Ankiety są źródłem informacji o tym, czego studenci doświadczają: jasności komunikacji, dostępności informacji zwrotnej czy organizacji zajęć. Globalna satysfakcja, oczekiwana ocena i odczuwana trudność mogą jednak mieszać się z oceną konkretnego zachowania prowadzącego. Brak odpowiedzi może zmieniać skład grupy respondentów. Hospitacja ocenia obserwowany fragment nauczania według zdefiniowanych kryteriów; jej niepewność zależy m.in. od doboru zajęć i oceniających. Audyt materiałów pozwala ustalić, jakie działania umożliwiono, ale nie czy studenci je wykonali i co dzięki nim osiągnęli. Czas przewidziany na konsultacje opisuje organizację dostępu, nie dostęp faktyczny. Dobór co najmniej kilku odrębnych źródeł ma ujawniać rozbieżności, a nie je ukrywać przez uśrednianie.
 
+\subsection{Możliwości wykładowcy i warunki realizacji}
+
+Ocena pracy dydaktycznej wymaga rozdzielenia trzech obiektów: kompetencji wykładowcy, praktyki rzeczywiście zastosowanej w danym module oraz warunków jej realizacji. Kompetencje obejmują m.in.~opanowanie treści, zdolność zdiagnozowania błędu i umiejętność zaprojektowania informacji zwrotnej. Są częściowo ukryte. Można je oceniać przez próbkę działania, np.~opracowanie zadania i korektę anonimowego, przykładowego rozwiązania, ale nie odczytuje się ich z pojedynczej ankiety. Praktyka to konkretne decyzje w grupie: dobór wymagań, sposób rozłożenia pracy, forma wsparcia i reakcja na wyniki studentów. Warunki obejmują czas, rozmiar i przygotowanie grupy, plan innych zajęć, dostępne narzędzia, uprawnienia do zmiany programu oraz wsparcie ze strony uczelni.
+
+Dla wykładowcy \(l\) i modułu \(m\) niech \(\boldsymbol{\phi}_l\) oznacza profil kompetencji, \(a\) wariant prowadzenia, a \(\mathbf{c}_{lm}\) warunki. Zbiór wariantów wykonalnych opisuje
+\[
+  \mathcal{A}_{lm}=\{a:\ a\in\mathcal{S}_{lm},\
+       \mathbf{r}(a;\boldsymbol{\phi}_l,\mathbf{c}_{lm})
+         \leq\mathbf{b}_{lm}\}.
+\]
+\(\mathcal{S}_{lm}\) obejmuje warianty możliwe przy danym zakresie decyzji, wymaganiach bezpieczeństwa i warunkach dostępności. \(\mathbf{r}\) oznacza zapotrzebowanie na zasoby, a \(\mathbf{b}_{lm}\) ich dostępność; nierówność odczytuje się składowo. Przykładowo czas potrzebny na przygotowanie, kontakt ze studentami, konsultacje i ocenianie liczy się łącznie, w tym samym oknie i z uwzględnieniem innych obowiązków. Jeżeli każda z \(N\) prac wymaga \(t_{\mathrm{fb}}\) minut indywidualnej informacji zwrotnej, sam ten składnik wynosi \(N t_{\mathrm{fb}}\) minut. Budżet wyznacza możliwe do utrzymania obciążenie, nie liczbę godzin, które osoba mogłaby jednorazowo przepracować kosztem regeneracji. Uzgodnione dostosowania uwzględnia się przez warunki pracy, bez ujawniania danych zdrowotnych i bez domniemywania jakości z samego dostosowania. Czas na przeszkolenie lub wsparcie metodyczne należy do zasobów organizacyjnych, a nie do stałych cech osoby.
+
+Model nie traktuje wszystkich warunków jako zewnętrznych. Wielkość grupy i obsada są zwykle poza zakresem decyzji prowadzącego, ale sposób wykorzystania dostępnej platformy i część terminów mogą do niego należeć. Granice odpowiedzialności zapisuje się dla danego modułu i dla każdej decyzji. Obowiązujące reguły organizacyjne opisują część zastanych ograniczeń. Ich zgodność z celami jakości bada się oddzielnie, zamiast włączać ją do definicji jakości.
+
+\subsection{Pomiar jakości praktyki i skuteczności}
+
+Niech \(\mathbf{Q}_{lm}=(Q_1,\ldots,Q_K)\) oznacza profil jakości zastosowanej praktyki, np.~zgodność z celami, adekwatność wymagań, jakość informacji zwrotnej i rzeczywistą dostępność wsparcia. Każdy wymiar definiuje się przez kryterium oraz próbkę możliwych obserwacji. Jakość informacji zwrotnej można ocenić na podstawie tego, czy wskazuje błąd, wyjaśnia go i umożliwia poprawę. Czas odpowiedzi i odsetek prac z komentarzem opisują terminowość i zasięg, nie jakość treści. Analogicznie ankieta może dokumentować doświadczenie studentów z dostępem do pomocy, a hospitacja obecność określonej praktyki. Oceny ankietowe traktuje się jako wielowymiarowe, nie jako pojedynczą skalę skuteczności.\footnote{H.~W. Marsh (1982), \emph{SEEQ: A reliable, valid, and useful instrument for collecting students' evaluations of university teaching}, \href{https://doi.org/10.1111/j.2044-8279.1982.tb02505.x}{doi:10.1111/j.2044-8279.1982.tb02505.x}.}
+
+Dla obserwacji \(Y_{lmjru}\) wskaźnika \(j\), oceniającego \(r\) i jednostki \(u\) (np.~lekcji lub próbki prac) ilustracyjny model odpowiedzi porządkowej ma postać
+\[
+ \operatorname{logit}\Pr(Y_{lmjru}\ge s)
+   =\alpha_j+\boldsymbol{\lambda}_j^\top\mathbf{Q}_{lm}
+     +\boldsymbol{\beta}_j^\top\mathbf{x}_{lmjru}
+     +v_r+w_{lmu}-\kappa_{js}.
+\]
+Progi \(\kappa_{js}\) są uporządkowane; położenie skali wymaga ograniczenia identyfikującego, np.~ustalenia \(\alpha_j=0\) i kalibracji wymiarów \(\mathbf{Q}\). Wektor \(\mathbf{x}\) obejmuje zdefiniowane z góry źródła zróżnicowania odczytu, \(v_r\) surowość oceniającego, a \(w_{lmu}\) różnice między obserwowanymi jednostkami w module. Ostatnie dwa składniki można rozdzielić tylko wtedy, gdy sposób doboru pozwala porównać oceniających i powtarzające się obserwacje. Jednorazowa hospitacja nie wystarcza do oszacowania zmienności między zajęciami. Wymaga się osobnej analizy selekcji odpowiedzi ankietowych. Model dotyczy wyłącznie wskaźników porządkowych; godziny i odsetki zachowują własne jednostki i mianowniki. Zgodność ocen dwóch obserwatorów tej samej lekcji nie potwierdza jeszcze, że ocena uogólnia się na cały moduł.\footnote{H.~C. Hill, C.~Y. Charalambous i M.~A. Kraft (2012), \emph{When Rater Reliability Is Not Enough: Teacher Observation Systems and a Case for the Generalizability Study}, \href{https://doi.org/10.3102/0013189X12437203}{doi:10.3102/0013189X12437203}. Badanie dotyczyło obserwacji szkolnych; do uczelni przenosi się zasadę projektowania pomiaru, nie oszacowane wartości.}
+
+Skuteczność oznacza zmianę wyników studentów przypisywalną praktyce, a nie odczyt \(\mathbf{Q}_{lm}\). Niech \(V_{ik\tau}(a)\) oznacza potencjalny wynik studenta \(i\) dla kompetencji \(k\) po czasie \(\tau\), gdy zastosowano wariant \(a\). Dla ustalonych warunków porównanie wynosi
+\[
+ \Delta_{k,\tau}(a,a';\mathbf{c})
+   =\mathbb{E}[V_{ik\tau}(a)-V_{ik\tau}(a')\mid\mathbf{c}].
+\]
+Estymacja wymaga porównywalnego niezależnego pomiaru oraz projektu uzasadniającego kontrast przyczynowy. Dopasowanie regresji do ocen kursowych nie wystarcza, zwłaszcza gdy prowadzący współtworzy skalę ocen. Przy współprowadzeniu zajęć skutek dotyczy w pierwszej kolejności wariantu pracy zespołu. P01 nie estymuje tego kontrastu.
+
+\subsection{Ocena względem celu i względem możliwości}
+
+Dla wymiaru \(k\), w którym wyższy wynik jest korzystniejszy, można rozpatrzyć dwie luki. \(q^{\mathrm{cel}}_k\) oznacza uzasadniony poziom potrzebny studentom, \(q^{\mathrm{obs}}_{lmk}\) oszacowaną jakość zastosowanej praktyki, a \(q^{\mathrm{osiag}}_{lmk}\) poziom osiągalny według dowodów dla porównywalnego, wykonalnego wariantu w tych samych warunkach:
+\[
+  L^{\mathrm{cel}}_{lmk}
+    =[q^{\mathrm{cel}}_k-q^{\mathrm{obs}}_{lmk}]_+,\qquad
+  L^{\mathrm{wyk}}_{lmk}
+    =[q^{\mathrm{osiag}}_{lmk}-q^{\mathrm{obs}}_{lmk}]_+ ,
+  \qquad [x]_+=\max(0,x).
+\]
+Pierwsza luka odpowiada na pytanie, czego zabrakło studentom. Druga informuje, czy istnieje udokumentowana możliwość poprawy w obecnych warunkach. Nie jest różnicą do teoretycznego maksimum i nie służy wyliczaniu osobistej winy. Oba porównania wymagają wspólnej skali, a druga luka także wiarygodnego wariantu odniesienia. Gdy porównywalnego wariantu nie ma, druga luka pozostaje nieoszacowana. Osobno raportuje się niepewność i sprawdza kompromisy między wymiarami: wariant najlepszy dla szybkości nie musi dawać najlepszej informacji zwrotnej. Nie sumuje się luk w ranking osób.
+
+Na przykład zarezerwowanie godzin konsultacji i faktyczne uzyskanie pomocy mierzą różne rzeczy. Jeżeli terminy regularnie nakładają się na obowiązkowe zajęcia, porównuje się dostępność w tych samych grupach i granicach czasu, np.~dla stałego terminu i dyżuru z zapisami połączonego z pytaniami asynchronicznymi. W przykładzie ilustracyjnym, przy celu 90\%, wyniku 60\% i wykonalnym wariancie osiągającym 75\%, luka względem celu wynosi 30 punktów procentowych, a udokumentowana możliwość poprawy 15 punktów. Nie są to dane ani progi P01. Jeśli prowadzący nie może zmienić terminu lub narzędzia, niedostępność nadal jest problemem studentów, ale nie dowodzi złej decyzji wykładowcy. Jeśli możliwy wariant poprawia dostęp bez pogorszenia czasu odpowiedzi i bez przeniesienia pracy na wieczory, wskazuje konkretne usprawnienie. Ten sam sposób rozumowania stosuje się do informacji zwrotnej, liczebności grup i złożoności wymagań. Model służy rozróżnieniu działań prowadzącego, decyzji organizacyjnych i sytuacji, w których nie ma jeszcze danych do oceny.
+
 \subsection{Wymagania jako źródło dowodów i element nauczania}
 
 Wejściówka, praca domowa, projekt i aktywność mają podwójną rolę. Wytwarzają obserwacje o studencie i mogą jednocześnie zmieniać jego kompetencje. Ten sam wynik wejściówki nie powinien więc zastępować niezależnego pomiaru trwałego efektu wejściówek. W określonych warunkach eksperymentalnych aktywne wydobywanie informacji z pamięci sprzyjało późniejszemu przypominaniu bardziej niż ponowne studiowanie. Takiego wyniku nie należy przenosić automatycznie na każdą kartkówkę, jej wagę w ocenie czy każdy rodzaj kompetencji.\footnote{H.~L. Roediger III i J.~D. Karpicke (2006), \emph{Test-Enhanced Learning}, \href{https://doi.org/10.1111/j.1467-9280.2006.01693.x}{doi:10.1111/j.1467-9280.2006.01693.x}. M.~A. McDaniel i in. (2011) badali krótki quiz z informacją zwrotną w nauczaniu szkolnym, nie akademickim: \href{https://doi.org/10.1037/a0021782}{doi:10.1037/a0021782}.}
