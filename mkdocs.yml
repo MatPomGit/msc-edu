@@ -1,0 +1,9 @@
+# Public site: curated site/ only. Never serve internal docs/ or research/.
+site_name: "Projekt badawczy"
+docs_dir: site
+site_dir: build/site
+theme:
+  name: mkdocs
+  highlightjs: false
+nav:
+  - O projekcie: index.md

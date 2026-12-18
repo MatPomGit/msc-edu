@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cytuj właściwą wersję projektu; współautorów dodawaj po potwierdzeniu ich wkładu."
+type: software
+title: "REPLACE: Research Project Title"
+authors:
+  - family-names: "Pomianek"
+    given-names: "Mateusz"
+    orcid: "https://orcid.org/0000-0001-7769-8919"
+version: "0.1.0"
