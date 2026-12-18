@@ -41,3 +41,17 @@ W [metodyce DID 2025](https://ela.nauka.gov.pl/DID-metodyka-2025.pdf) pozycja uc
 ## Zakres wniosków
 
 ELA nie mierzy wprost retencji, transferu, samoregulacji, kompetencji społecznych ani ogólnej jakości życia. Brak ich w raporcie nie dowodzi ich niskiego poziomu. Wynagrodzenia i bezrobocie opisują określone wyniki ekonomiczne, zależne również od regionu, selekcji, doświadczenia i zakresu rejestrów; normalizacja regionalna nie usuwa wszystkich różnic. Poziom uczelni może ukrywać różnice między kierunkami. Dane zbiorowe nie dają podstaw do wniosków o cechach osoby, psychometrycznej trafności indywidualnych pomiarów czy przyczynowym efekcie wykładowcy.
+
+
+## Audyt lokalnych plików
+
+Do inwentaryzacji plików pobranych z ELA przygotowano `scripts/audit_ela.py`. Narzędzie odczytuje CSV i XLSX, oblicza sumy SHA-256, liczy wiersze oraz puste pola i wyszukuje w słowniku wiersze dotyczące WWZ/WWB. Puste pole to tylko jedna z możliwych reprezentacji braku. Dopasowanie tekstowe nie potwierdza definicji, mianowników, zakresu ani praw użycia; wymagane jest ich sprawdzenie w rzeczywistym słowniku.
+
+Przykład w PowerShell, po pobraniu obu plików do katalogu roboczego i zainstalowaniu `openpyxl`:
+
+```powershell
+py -m pip install openpyxl
+py scripts/audit_ela.py --csv C:\ELA\graduates-institution-data.csv --dictionary C:\ELA\graduates-institution-dictionary.xlsx --output C:\ELA\audyt_ela.json
+```
+
+Pliki wejściowe i raport lokalny pozostają poza repozytorium do czasu sprawdzenia warunków ich wykorzystania. Poprawność narzędzia sprawdza się na jawnie syntetycznych próbkach; nie są one danymi ELA. Sam audyt nie potwierdza wykonalności analizy, dopóki pliki nie zostaną odczytane.
