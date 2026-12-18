@@ -2,6 +2,7 @@
 """Audyt lokalnego CSV ELA i słownika XLSX; nie interpretuje wyników naukowo."""
 import argparse
 import csv
+import codecs
 import hashlib
 import json
 from pathlib import Path
@@ -16,11 +17,12 @@ def metadata(path):
 
 
 def inspect_csv(path):
-    sample = path.read_bytes()[:65536]
+    with path.open("rb") as stream:
+        sample = stream.read(65536)
     encoding = None
     for candidate in ("utf-8-sig", "cp1250"):
         try:
-            sample_text = sample.decode(candidate)
+            sample_text = codecs.getincrementaldecoder(candidate)().decode(sample, final=False)
         except UnicodeDecodeError:
             continue
         encoding = candidate
