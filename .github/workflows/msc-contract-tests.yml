@@ -51,3 +51,46 @@ jobs:
           /tmp/msc-mkdocs/bin/mkdocs build --strict
       - name: Audit every rendered public Pages asset
         run: python3 -B scripts/validate_site.py --strict
+
+  manuscript-pdf:
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout isolated PR
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+          lfs: false
+      - name: Assert exact PR SHA
+        env:
+          EXPECTED_SHA: ${{ github.event.pull_request.head.sha }}
+        run: test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+      - name: Install LaTeX toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            latexmk texlive-latex-extra texlive-lang-polish texlive-fonts-recommended lmodern poppler-utils
+      - name: Build P01 and inspect PDF
+        working-directory: manuscripts/P01
+        run: |
+          set -euo pipefail
+          latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error -outdir=/tmp/p01-build main.tex
+          pdfinfo /tmp/p01-build/main.pdf
+          pdftotext /tmp/p01-build/main.pdf /tmp/p01-build/main.txt
+          test -s /tmp/p01-build/main.txt
+          if grep -Eq 'LaTeX Warning: (There were undefined references|Reference .* undefined)' /tmp/p01-build/main.log; then
+            echo "Undefined references found"
+            exit 1
+          fi
+      - name: Retain review PDF
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: P01-review-pdf
+          path: /tmp/p01-build/main.pdf
+          if-no-files-found: error
+          retention-days: 7
