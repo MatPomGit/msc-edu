@@ -3,6 +3,7 @@
 import argparse
 import csv
 from decimal import Decimal, InvalidOperation
+from fractions import Fraction
 import hashlib
 import json
 from pathlib import Path
@@ -36,7 +37,7 @@ def midranks(values, higher_better=True):
     rank = {}
     for value in sorted_values:
         count = counts[value]
-        rank[value] = 100.0 * (lower + (count - 1) / 2.0) / (n - 1)
+        rank[value] = Fraction(100 * (2 * lower + count - 1), 2 * (n - 1))
         lower += count
     return [rank[value] for value in values]
 
@@ -45,7 +46,7 @@ def priority_ranks(scores):
     """Pozycja 1 = najwyższy wynik; remisy otrzymują średnią pozycję."""
     n = len(scores)
     ascending = midranks(scores)
-    return [1.0 + (100.0 - value) * (n - 1) / 100.0 for value in ascending]
+    return [Fraction(1) + (100 - value) * (n - 1) / 100 for value in ascending]
 
 
 def median(values):
@@ -62,17 +63,17 @@ def summarize(rows):
     gaps = [abs(a - b) for a, b in zip(salary_order, job_order)]
     scenarios = {}
     ranks = {}
-    for weight in (0.0, 0.25, 0.5, 0.75, 1.0):
+    for weight in (Fraction(0), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1)):
         scores = [weight * x + (1 - weight) * y for x, y in zip(salary, unemployment)]
         positions = priority_ranks(scores)
         ranks[weight] = positions
         scenarios[str(weight)] = {
-            "waga_wwz": weight, "waga_wwb": 1 - weight,
+            "waga_wwz": float(weight), "waga_wwb": float(1 - weight),
             "liderzy_id": [rows[i]["id"] for i, v in enumerate(positions) if v == min(positions)],
         }
-    middle = ranks[0.5]
+    middle = ranks[Fraction(1, 2)]
     differences = [max(abs(a - b), abs(a - c))
-                   for a, b, c in zip(middle, ranks[0.0], ranks[1.0])]
+                   for a, b, c in zip(middle, ranks[Fraction(0)], ranks[Fraction(1)])]
     nondominated = sum(
         not any(
             other["wwz"] >= row["wwz"] and other["wwb"] <= row["wwb"]
@@ -86,10 +87,10 @@ def summarize(rows):
         "wwz": {"min": float(min(wwz)), "mediana": median(wwz), "max": float(max(wwz))},
         "wwb": {"min": float(min(wwb)), "mediana": median(wwb), "max": float(max(wwb)),
                 "zera": sum(x == 0 for x in wwb)},
-        "roznica_pozycji_wwz_wwb": {"mediana": median(gaps), "maksimum": max(gaps)},
+        "roznica_pozycji_wwz_wwb": {"mediana": median(gaps), "maksimum": float(max(gaps))},
         "zmiana_od_50_50_do_skrajnej_wagi": {
             "mediana_maksymalnej_zmiany_pozycji": median(differences),
-            "maksymalna_zmiana_pozycji": max(differences),
+            "maksymalna_zmiana_pozycji": float(max(differences)),
             "co_najmniej_20_pozycji": sum(v >= 20 for v in differences),
         },
         "niedominowane_wwz_wwb": nondominated,
