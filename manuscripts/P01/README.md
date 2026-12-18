@@ -4,7 +4,7 @@
 
 **Pytanie:** Z jakim ryzykiem bieżące reguły rozpoznają opanowanie kompetencji i kiedy alternatywa zmniejsza to ryzyko w różnych kontekstach?
 
-**Planowany wkład:** odtwarzalna procedura wyznaczania granic stosowalności wskaźnika oraz porównanie dwóch reguł względem wspólnego odniesienia. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md).
+**Planowany wkład:** odtwarzalna procedura wyznaczania granic stosowalności wskaźnika oraz porównanie dwóch reguł względem wspólnego odniesienia. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md). Projekt pomiaru odniesienia opisano w [zadaniach autentycznych](../../research/reference-tasks.md).
 
 Źródło tekstu: [main.tex](main.tex). Bibliografia: [references.bib](references.bib). Wyniki wypełniać tylko na podstawie identyfikowalnych, wygenerowanych artefaktów i rejestru dowodów. Cytowania sprawdzać w pełnym tekście źródeł. Nie traktować planów ani danych syntetycznych jako wyników empirycznych.
 

@@ -8,11 +8,15 @@ W jakim stopniu obowiązujące reguły wnioskowania z ocen i punktacji pozwalaj�
 
 Jednostka decyzji: student w określonym module. Jednostki wdrożenia i uogólnienia: moduł, kierunek, uczelnia. Populacja docelowa: studenci wybranych typów kierunków na polskich uczelniach. Informatyka i psychologia to proponowane kontrastowe konteksty, nie potwierdzone lokalizacje badania. Dobór dostępnościowy nie uzasadnia estymacji ogólnopolskiej. Formalne potwierdzenie uczestnictwa jednostek i operat doboru są osobnym etapem.
 
-## Mierzona cecha i odniesienie
+## Horyzonty efektów i mierzona cecha
+
+Odległy cel dotyczy zdolności absolwenta do samodzielnego i odpowiedzialnego funkcjonowania w zawodzie i życiu społecznym. Obejmuje rozwiązywanie nieprzewidzianych problemów, uczenie się w toku pracy, współpracę i komunikację, orientację w normach danego środowiska wraz z krytycznym osądem, a także przedstawianie własnych kompetencji i przedsiębiorczość jako jedną z możliwych dróg. Nie zakłada się jednego profilu dla wszystkich kierunków ani obowiązku przedsiębiorczości. Zatrudnienie, pensja i założenie firmy są kontekstowymi wynikami dalszych losów, nie bezpośrednimi miarami kompetencji.
+
+P01 mierzy bliższy efekt: działanie w autentycznym, kontrolowanym zadaniu. Stopień i test pozostają badanymi sygnałami, a zadanie praktyczne jest bogatszym, wciąż niedoskonałym odniesieniem. Uogólnienie na faktyczne działanie w pracy wymaga osobnego badania absolwentów.
 
 Wspólna część transferu to rozpoznanie struktury nowego problemu, wybór i uzasadnienie rozwiązania oraz jego korekta po otrzymaniu nowego dowodu. Osobno ocenia się treść fachową: np. diagnostykę awarii w informatyce i analizę zanonimizowanej fikcyjnej sytuacji w psychologii. To nie jest jedna skala kompetencji zawodowych dla obu kierunków. Wspólne porównania wymagają empirycznie uzasadnionych zadań kotwiczących i porównywalności kryteriów; gdy to się nie powiedzie, pozostają wyniki w obrębie kierunków.
 
-Odniesienie: niećwiczone zadania transferowe spoza źródeł, z których powstała ocena końcowa, oceniane według zamrożonej rubryki przez osoby bez wglądu w oceny i decyzje badanych reguł. Równoległe zadania na początku i końcu modułu pozwalają rozdzielić poziom końcowy od przyrostu, o ile ich porównywalność jest uzasadniona. Główny wynik odniesienia dotyczy opanowania na końcu modułu. Przyrost i utrzymanie efektu to odrębne wyniki; ewentualny pomiar opóźniony wymaga odrębnego planu. Odniesienie ma własny błąd i nie jest bezpośrednim odczytem cechy latentnej.
+Odniesienie: niećwiczone zadania transferowe spoza źródeł, z których powstała ocena końcowa, oceniane według zamrożonej rubryki przez osoby bez wglądu w oceny i decyzje badanych reguł. Równoległe zadania na początku i końcu modułu pozwalają rozdzielić poziom końcowy od przyrostu, o ile ich porównywalność jest uzasadniona. Główny wynik odniesienia dotyczy opanowania na końcu modułu. [Zadania autentyczne](reference-tasks.md) wymagają samodzielnego rozpoznania problemu, pozyskania nowej wiedzy z określonych źródeł, wykonania rozwiązania i jego korekty po ujawnieniu dodatkowych informacji. Operacyjnie samodzielność oznacza odpowiedzialność za tok decyzji i świadome korzystanie z dopuszczonych źródeł lub konsultacji, nie zakaz korzystania z pomocy. Przyrost i utrzymanie efektu to odrębne wyniki; ewentualny pomiar opóźniony wymaga odrębnego planu. Odniesienie ma własny błąd i nie jest bezpośrednim odczytem cechy latentnej.
 
 ## Porównywane reguły
 

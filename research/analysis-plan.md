@@ -18,6 +18,12 @@ Ocena jest zmienną porządkową. Zacząć od wyników odniesienia według kateg
 
 Ocenić wkład zadań, oceniających i rubryki do niepewności poprzez powtórną, niezależną ocenę przewidzianej części materiału, z oceną wrażliwości na próg odniesienia. Oddzielić niepewność oszacowania średniej od rozrzutu predykcji dla osoby. Wersje testów wejściowych i końcowych porównać przed wnioskowaniem o przyroście.
 
+## Wykonanie zadania a dalsze funkcjonowanie
+
+Wynikiem pierwotnym jest decyzja z niezależnie ocenionego zadania autentycznego. Raportować także oddzielne wymiary wspólnej rubryki: rozpoznanie problemu, pozyskanie i ocenę informacji, wykonanie, adaptację po zmianie warunków oraz uzasadnienie i komunikację. Ocena fachowa i decyzja o wspólnej kompetencji nie są tym samym. Rejestrować wkład wsparcia i uzgodnionych dostosowań; te ostatnie nie obniżają wyniku. Nie wyprowadzać indywidualnej samodzielności wyłącznie z produktu końcowego, jeśli nie ma dowodów dotyczących procesu i wkładu.
+
+Wyniki testu, zadania praktycznego i ewentualnego pomiaru u absolwentów pozostają osobne. Zgodność z zadaniem praktycznym nie dowodzi trafności predykcji dalszego funkcjonowania. Osobno zarejestrowana obserwacja absolwentów uwzględniłaby m.in. dostęp do miejsc pracy, kontekst branżowy i zasoby społeczne, brakujące obserwacje oraz różnice między praktyką zawodową, pracą poza zawodem i innymi ścieżkami. Nie włączać tych wyników do analizy pierwotnej P01.
+
 ## Walidacja i liczebność
 
 Estymować parametry tylko na części kalibracyjnej. Odkładać całe moduły, a gdy liczba ośrodków na to pozwoli, także kierunki lub uczelnie. Wspólną regułę oceniać zarówno bez lokalnej kalibracji, jak i z nią, na osobnym zbiorze testowym. Wspólne procedury odniesienia i podział grup blokują wyciek danych między tymi etapami. Uwzględnić grupowanie studentów w modułach i ośrodkach; przy małej liczbie klastrów nie podawać nieuzasadnionej precyzji ani wyników krajowych.
