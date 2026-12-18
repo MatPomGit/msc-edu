@@ -82,3 +82,12 @@ py scripts/audit_ela.py --csv C:\ELA\graduates-institution-data.csv --dictionary
 ```
 
 Pliki wejściowe i raport lokalny pozostają poza repozytorium do czasu sprawdzenia warunków ich wykorzystania. Poprawność narzędzia sprawdza się na jawnie syntetycznych próbkach; nie są one danymi ELA. Audyt danych potwierdza techniczną możliwość opisanego porównania; nie potwierdza trafności szerszych wniosków ani praw redystrybucji.
+
+
+Lokalną kontrolę przekroju i unikatowości kluczy można odtworzyć bez kopiowania danych do repozytorium:
+
+```powershell
+py scripts/check_ela_feasibility.py --csv C:\ELA\graduates-institution-data.csv --year 2023 --level 2
+```
+
+Skrypt raportuje wszystkie klucze i liczbowe wartości w przekroju. Nie rozstrzyga tożsamości mianowników ani przyczyn obserwowanych wartości.
