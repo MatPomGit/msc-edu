@@ -13,6 +13,7 @@ SCENARIOS = {
     "zgodnosc": {"A": (70, 70, 70, 2), "B": (50, 50, 50, 3)},
     "rozbieznosc": {"A": (90, 40, 30, 2), "B": (80, 60, 60, 3)},
     "kompromis": {"A": (80, 75, 40, 2), "B": (80, 55, 70, 3)},
+    "blisko": {"A": (70, 60, 55, 2), "B": (70, 58, 56, 3)},
 }
 
 
@@ -32,7 +33,7 @@ def choose(means, costs, budget, weight):
 
 
 def experiment(rng, scenario, repetitions, n, missing, weight, budget):
-    sigma, counts = 12.0, {"A": 0, "B": 0, "odroczono": 0, "blad_testu": 0}
+    sigma, counts = 12.0, {"A": 0, "B": 0, "odroczono": 0, "blad_testu": 0, "test_odroczono": 0}
     truth = {k: (v[1], v[2]) for k, v in scenario.items()}
     cost = {k: v[3] for k, v in scenario.items()}
     oracle = choose(truth, cost, budget, weight)
@@ -57,7 +58,9 @@ def experiment(rng, scenario, repetitions, n, missing, weight, budget):
         test_pair = {k: None if v is None else (v[0], v[0]) for k, v in observed.items()}
         test_selected = choose(test_pair, cost, budget, weight)
         counts[selected if selected else "odroczono"] += 1
-        if test_selected is not None and test_selected != oracle:
+        if test_selected is None:
+            counts["test_odroczono"] += 1
+        elif test_selected != oracle:
             counts["blad_testu"] += 1
     decided = repetitions - counts["odroczono"]
     wrong = counts["B" if oracle == "A" else "A"]
@@ -68,6 +71,8 @@ def experiment(rng, scenario, repetitions, n, missing, weight, budget):
         "blad_wyboru_na_wszystkie_proby": wrong / repetitions,
         "blad_wyboru_wsrod_rozstrzygnietych": wrong / decided if decided else None,
         "bledny_wybor_testowy_na_wszystkie_proby": counts["blad_testu"] / repetitions,
+        "test_odroczenia": counts["test_odroczono"],
+        "mc_se_odroczen": math.sqrt((counts["odroczono"] / repetitions) * (1 - counts["odroczono"] / repetitions) / repetitions),
         "mc_se_bledu": math.sqrt((wrong / repetitions) * (1 - wrong / repetitions) / repetitions),
     }
 
@@ -103,6 +108,7 @@ def run(seed, repetitions, recovery_repetitions):
     rng = random.Random(seed)
     configs = [
         ("zgodnosc", 0.5, 3, 0.1),
+        ("blisko", 0.5, 3, 0.1),
         ("rozbieznosc", 0.5, 3, 0.1),
         ("rozbieznosc_limit", 0.5, 2, 0.1),
         ("rozbieznosc_brak", 0.5, 3, 0.8),
