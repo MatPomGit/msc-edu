@@ -258,10 +258,12 @@ Wymiary mogą obejmować osobno retencję, transfer i samoregulację, jeśli prz
 
 Niech \(\mathcal A_{lm}^{*}\subseteq\mathcal A_{lm}\) będzie zbiorem wariantów wykonalnych w określonym module, spełniających wcześniej ustalone wymagania dostępności i bezpieczeństwa. Zbiór ten może być pusty; wtedy model nie wskazuje wariantu i sygnalizuje potrzebę zmiany warunków lub pozyskania danych. Dla wariantów w tym zbiorze, przy kierunku „więcej znaczy lepiej” dla każdego z \(K\) wymiarów, wariant \(a'\) dominuje \(a\), gdy
 \begin{equation}\label{eq:dominance}
- \mu_{k\tau}(a';\mathbf c)\geq\mu_{k\tau}(a;\mathbf c)
- \quad\text{dla wszystkich }k,\qquad
- \mu_{k\tau}(a';\mathbf c)>\mu_{k\tau}(a;\mathbf c)
- \quad\text{dla co najmniej jednego }k.
+ \begin{aligned}
+ \mu_{k\tau}(a';\mathbf c)&\geq\mu_{k\tau}(a;\mathbf c)
+ &&\text{dla wszystkich }k,\\
+ \mu_{k\tau}(a';\mathbf c)&>\mu_{k\tau}(a;\mathbf c)
+ &&\text{dla co najmniej jednego }k.
+ \end{aligned}
 \end{equation}
 Zbiór wariantów niezdominowanych, czyli rozwiązań Pareto, tworzą wykonalne warianty, dla których nie istnieje w \(\mathcal A_{lm}^{*}\) inny wariant spełniający warunek~\eqref{eq:dominance}. Nie wyznacza to automatycznie jednej decyzji: wybór między niezdominowanymi wariantami wymaga jawnego wskazania priorytetów i zainteresowanych stron. Jeśli czas lub inne koszty nie zostały ujęte jako ograniczenia, należy dodać je jako osobne kryteria o odpowiednim kierunku; w przeciwnym razie można pominąć istotny kompromis.
 
@@ -286,7 +288,7 @@ Poniżej zdefiniowano kandydatów do oceny trafności, nie zestaw wskaźników o
   \mathbf{a}_j^\top\boldsymbol{\theta}_i(t)-b_j
   +\boldsymbol{\gamma}_j^\top\mathbf{x}_{ij}.
 \end{equation}
-Wektor \(\mathbf{a}_j\) określa wrażliwość zadania na kompetencje, \(b_j\) jego położenie na skali, a \(\mathbf{x}_{ij}\) opisuje zarejestrowane warunki wykonania, np.~limit czasu lub format. Model wymaga wspólnej skali oraz danych pozwalających odróżnić efekt formatu od różnic kompetencji. Zmiana krzywej odpowiedzi między grupami przy tym samym poziomie cechy może sygnalizować różnicowe funkcjonowanie zadania. Nie jest sama w sobie dowodem dyskryminacji ani podstawą diagnozy.\footnote{F.~M. Lord (1952), \emph{A Theory of Test Scores}, \href{https://www.ets.org/research/policy_research_reports/publications/book/1952/hhfs.html}{ETS}.}
+Wektor \(\mathbf{a}_j\) określa wrażliwość zadania na kompetencje, \(b_j\) jego położenie na skali, a \(\mathbf{x}_{ij}\) opisuje zarejestrowane warunki wykonania, np.~limit czasu lub format. Model wymaga wspólnej skali oraz danych pozwalających odróżnić efekt formatu od różnic kompetencji. Zmiana krzywej odpowiedzi między grupami przy tym samym poziomie cechy może sygnalizować różnicowe funkcjonowanie zadania. Nie jest sama w sobie dowodem dyskryminacji ani podstawą diagnozy.\footnote{F.~M. Lord (1952), \emph{A Theory of Test Scores}, \href{https://www.ets.org/research/policy_research_reports/publications/book/1952/hhfs.html}{ETS}; P.~W. Holland i H. Wainer (red., 1993), \emph{Differential Item Functioning}, \href{https://www.routledge.com/Differential-Item-Functioning-1st-Edition/Holland-Wainer/p/book/9780805809725}{Routledge}.}
 \item[Ocena końcowa.] Jeżeli regulamin stosuje sumę ważoną, wynik punktowy oblicza się jako
 \begin{equation}
   Z_i=\sum_{\ell=1}^{L}w_\ell S_{i\ell},\qquad
@@ -296,11 +298,11 @@ Kategorię \(G_i=g\) przypisuje się, gdy \(q_{g-1}\leq Z_i<q_g\). Ostatni przed
 \item[Praca domowa i projekty.] Odsetek oddanych prac \(H_i=n_i^{\mathrm{odd}}/n_i^{\mathrm{wym}}\) opisuje wykonanie obowiązku. Różnicę jakości można oszacować przez \(R_i^{(2)}-R_i^{(1)}\) tylko dla porównywalnych prób na wspólnej skali. Dla projektu zachowuje się wektor ocen rubryki \(\mathbf{R}_i=(R_{i1},\ldots,R_{iK})\), zamiast ukrywać różnice między kryteriami w sumie. W projekcie grupowym \(\mathbf{R}_{g}\) opisuje produkt grupy \(g\); indywidualny wynik \(\mathbf{R}_{i\mid g}\) pochodzi z odrębnego dowodu, np.~obrony i udokumentowanego wkładu.
 \item[Aktywność.] \(A_i=n_i^{\mathrm{udok}}/n_i^{\mathrm{dost}}\) opisuje udział w dostępnych okazjach, jeśli takie okazje zdefiniowano i zarejestrowano. Jakość uzasadnienia ocenia się oddzielnie na podstawie próbki wypowiedzi lub równoważnej formy pisemnej. Przy braku okazji nie podaje się ilorazu.
 \item[Ankiety studenckie.] Dla pozycji \(j\) \(p_{jg}=n_{jg}/n^{\mathrm{odp}}_j\) oznacza udział odpowiedzi w kategorii \(g\), a \(r_j=n^{\mathrm{odp}}_j/n^{\mathrm{upr}}_j\) poziom odpowiedzi. Wynik pozycji opisuje doświadczenie osób odpowiadających; niski lub selektywny udział ogranicza uogólnienie. Satysfakcję i deklarowaną jasność instrukcji raportuje się oddzielnie, nie jako estymatory tego samego efektu.
-\item[Hospitacja i audyt materiałów.] \(B_k=n_k^{\mathrm{spełn}}/n_k^{\mathrm{ocen}}\) opisuje udział obserwowanych jednostek spełniających kryterium \(k\), np.~obecność użytecznej informacji zwrotnej. Jednostką jest obserwowana lekcja, fragment zajęć lub materiał, zgodnie z planem doboru. Wynik zawiera informację o doborze jednostek i rzetelności ocen. Audyt dowodzi dostępności możliwości ćwiczenia, nie jej wykorzystania.
-\item[Konsultacje.] \(C_{\mathrm{plan}}=h_{\mathrm{plan}}/h_{\mathrm{wym}}\) mierzy organizacyjną zgodność z wymiarem godzin. \(C_{\mathrm{dost}}(\tau)=n_{\leq\tau}/n_{\mathrm{zgł}}\) opisuje odsetek zarejestrowanych potrzeb, dla których zaoferowano dostępną pomoc w czasie \(\tau\), z pełnym okresem obserwacji. Nie obejmuje osób, które nie zgłosiły potrzeby z powodu bariery. Faktyczne skorzystanie z pomocy i rozwiązanie problemu są kolejnymi, odrębnymi wskaźnikami.
+\item[Hospitacja i audyt materiałów.] \(B_k=n_k^{\text{spełn}}/n_k^{\mathrm{ocen}}\) opisuje udział obserwowanych jednostek spełniających kryterium \(k\), np.~obecność użytecznej informacji zwrotnej. Jednostką jest obserwowana lekcja, fragment zajęć lub materiał, zgodnie z planem doboru. Wynik zawiera informację o doborze jednostek i rzetelności ocen. Audyt dowodzi dostępności możliwości ćwiczenia, nie jej wykorzystania.
+\item[Konsultacje.] \(C_{\mathrm{plan}}=h_{\mathrm{plan}}/h_{\mathrm{wym}}\) mierzy organizacyjną zgodność z wymiarem godzin. \(C_{\mathrm{dost}}(\tau)=n_{\leq\tau}/n_{\text{zgł}}\) opisuje odsetek zarejestrowanych potrzeb, dla których zaoferowano dostępną pomoc w czasie \(\tau\), z pełnym okresem obserwacji. Nie obejmuje osób, które nie zgłosiły potrzeby z powodu bariery. Faktyczne skorzystanie z pomocy i rozwiązanie problemu są kolejnymi, odrębnymi wskaźnikami.
 \end{description}
 
-Analogicznie dla obciążenia zachowuje się profil \((t_i,e_i,n_i^{\mathrm{bł}},n_i^{\mathrm{przerw}})\): czas pracy, deklarowany wysiłek na skali porządkowej, liczbę błędów i przerwanych prób. Nie sumuje się tych odczytów bez ustalenia ich wag i interpretacji. Przykładowo pomiar wysiłku zastosowano w badaniach nad transferem rozwiązywania problemów statystycznych; nie był to bezpośredni pomiar pojemności pamięci roboczej.\footnote{F.~G.~W.~C. Paas (1992), \emph{Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach}, \href{https://doi.org/10.1037/0022-0663.84.4.429}{doi:10.1037/0022-0663.84.4.429}.}
+Analogicznie dla obciążenia zachowuje się profil \((t_i,e_i,n_i^{\text{bł}},n_i^{\mathrm{przerw}})\): czas pracy, deklarowany wysiłek na skali porządkowej, liczbę błędów i przerwanych prób. Nie sumuje się tych odczytów bez ustalenia ich wag i interpretacji. Przykładowo pomiar wysiłku zastosowano w badaniach nad transferem rozwiązywania problemów statystycznych; nie był to bezpośredni pomiar pojemności pamięci roboczej.\footnote{F.~G.~W.~C. Paas (1992), \emph{Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach}, \href{https://doi.org/10.1037/0022-0663.84.4.429}{doi:10.1037/0022-0663.84.4.429}.}
 
 \subsection{Przykład modelu procesu poznawczego}
 
