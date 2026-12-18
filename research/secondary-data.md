@@ -13,8 +13,8 @@ Pytanie studium: jak zmienia się opis sytuacji ekonomicznej absolwentów, gdy w
 | Materiał | Dostęp i status |
 | --- | --- |
 | [Lista plików ELA](https://ela.nauka.gov.pl/pl/experts/source-data) | Strona udostępnia osobne słowniki i pliki CSV na poziomie kierunku, uczelni i kraju. |
-| [Uczelnie: wskaźniki CSV](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-institution-data.csv) | Adres opublikowany na stronie ELA; próba odczytu przez narzędzie przeglądu nie powiodła się. Zawartość, wersja, wymiary, kodowanie, wielkość i hash niezweryfikowane. |
-| [Uczelnie: słownik XLSX](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-institution-dictionary.xlsx) | Adres opublikowany przez ELA; nie udało się odczytać pliku. Nazwy kolumn i wartości braków nie są znane. |
+| [Uczelnie: wskaźniki CSV](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-institution-data.csv) | Adres opublikowany przez ELA; lokalny plik dostarczył właściciel. Strukturę i hash sprawdzono poniżej; tożsamość z bieżącym plikiem na serwerze i edycja pozostają do potwierdzenia. |
+| [Uczelnie: słownik XLSX](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-institution-dictionary.xlsx) | Adres opublikowany przez ELA; lokalny słownik dostarczył właściciel. Wybrane opisy zmiennych odczytano poniżej; wszystkie możliwe kody braków i pochodzenie wersji nadal wymagają weryfikacji. |
 | [Kierunki: wskaźniki CSV](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-major-data.csv) i [słownik XLSX](https://ela.nauka.gov.pl/sla-server/v6.0/dataExperts/graduates/graduates-major-dictionary.xlsx) | Alternatywa na poziomie programu; treść plików niezweryfikowana. |
 | [Opis badania ELA X, 2025](https://ela.nauka.gov.pl/ELA10_opis_badania_20250625.pdf) | Dokument historycznej edycji pomocny w rozpoznaniu definicji, nie automatycznie słownik edycji 11. |
 | [Metodyka DID 2025](https://ela.nauka.gov.pl/DID-metodyka-2025.pdf) | Udokumentowany przykład wykorzystania WWZ i WWB do rankingu; opis dotyczy tej edycji, a nie wszystkich zastosowań i nie jest zbiorem obserwacji do analizy ELA 11. |
@@ -53,13 +53,13 @@ Technicznie można porównać obie kolumny w tych samych wierszach, bez łączen
 
 Źródło oferuje dane zbiorowe na poziomie uczelni, kierunku i kraju. W pliku uczelni potwierdzono kombinację rocznika, identyfikatora uczelni i poziomu studiów oraz kolumny WWZ i WWB dla pierwszego roku. Nie ustalono kluczy na poziomie kierunku ani porównywalności między edycjami.
 
-Według [opisu edycji X](https://ela.nauka.gov.pl/ELA10_opis_badania_20250625.pdf), s. 31, WWZ odnosi średnie zarobki osoby do średnich zarobków w jej powiecie zamieszkania w badanym okresie; raport podaje średnią takich proporcji. Definicję, uwzględnioną populację i mianownik dla aktualnego pliku zweryfikować w jego słowniku. WWB odnosi ryzyko bezrobocia do lokalnej stopy, zgodnie z odpowiednią metodyką danej edycji; sprawdzić szczególnie zerowe i brakujące wartości mianownika oraz sposób agregacji. Liczba absolwentów grupy nie musi być mianownikiem każdego wskaźnika. Jednostki: wskaźniki względne są bezwymiarowe; czas i płace, o ile użyte, zachowują jednostki źródła.
+Według [opisu edycji X](https://ela.nauka.gov.pl/ELA10_opis_badania_20250625.pdf), s. 31, WWZ odnosi średnie zarobki osoby do średnich zarobków w jej powiecie zamieszkania w badanym okresie; raport podaje średnią takich proporcji. Słownik dostarczonego pliku potwierdza nazwę wskaźnika, lecz nie podaje w badanym wpisie pełnej definicji, uwzględnionej populacji ani mianownika; zweryfikować je dla właściwej edycji. WWB odnosi ryzyko bezrobocia do lokalnej stopy, zgodnie z odpowiednią metodyką danej edycji; sprawdzić szczególnie zerowe i brakujące wartości mianownika oraz sposób agregacji. Liczba absolwentów grupy nie musi być mianownikiem każdego wskaźnika. Jednostki: wskaźniki względne są bezwymiarowe; czas i płace, o ile użyte, zachowują jednostki źródła.
 
 W [metodyce DID 2025](https://ela.nauka.gov.pl/DID-metodyka-2025.pdf) pozycja uczelni powstaje z pozycji względem pozostałych uczelni w WWZ i WWB, z wagami po 50%. Analiza tego konkretnego zastosowania może porównać profil obu składowych z jedną wartością syntetyczną i pokazać wpływ wag; nie wolno utożsamiać tego rankingu z całą działalnością dydaktyczną ani zakładać, że system ELA jako całość ogranicza się do niego.
 
 ## Kryteria kwalifikacji danych i plan odtworzenia
 
-1. Pobrać CSV i słownik z tej samej edycji, zapisać źródłowe URL, datę, wersję, rozmiar, SHA-256 i warunki użycia. Sprawdzić rzeczywiste nagłówki, kodowanie, format liczb i identyfikatory.
+1. Potwierdzić edycję i pochodzenie dostarczonych CSV i słownika oraz warunki ich użycia. Zachować udokumentowane rozmiary, SHA-256, kodowanie, separator i identyfikatory; sprawdzić inne niż puste kody braków.
 2. Ustalić jeden rocznik, poziom agregacji, poziom studiów i horyzont po dyplomie dopiero po sprawdzeniu pokrycia. Odróżnić brak, wyłączenie, wartość niewyznaczalną i zero; nie imputować zera. Zaraportować liczbę jednostek po każdym filtrze oraz dostępne mianowniki.
 3. Porównać WWZ i WWB dla tej samej populacji i horyzontu, bez łączenia wierszy o nieuzasadnionej zgodności kluczy. Reguła wyższy WWZ i niższy WWB dotyczy interpretacji tych wskaźników w ELA, nie pełnego celu kształcenia. Zestawić profil ze scenariuszami wag i przedstawić stabilność, bez wartościowania pojedynczych osób.
 4. Jeśli danych nie da się wiarygodnie odczytać lub połączyć, zapisać stan i użyć innego dostępnego źródła po ponownej ocenie; nie wypełniać luk danymi pozornymi. Symulacje pozostają oddzielnym materiałem i nie zastępują danych empirycznych.
@@ -74,7 +74,7 @@ ELA nie mierzy wprost retencji, transferu, samoregulacji, kompetencji społeczny
 
 Do inwentaryzacji plików pobranych z ELA przygotowano `scripts/audit_ela.py`. Narzędzie odczytuje CSV i XLSX, oblicza sumy SHA-256, liczy wiersze oraz puste pola i wyszukuje w słowniku wiersze dotyczące WWZ/WWB. Puste pole to tylko jedna z możliwych reprezentacji braku. Dopasowanie tekstowe nie potwierdza definicji, mianowników, zakresu ani praw użycia; wymagane jest ich sprawdzenie w rzeczywistym słowniku.
 
-Przykład w PowerShell, po pobraniu obu plików do katalogu roboczego i zainstalowaniu `openpyxl`:
+Przykład w PowerShell, po umieszczeniu obu plików w katalogu roboczym i zainstalowaniu `openpyxl`:
 
 ```powershell
 py -m pip install openpyxl
