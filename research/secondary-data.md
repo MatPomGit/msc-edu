@@ -1,6 +1,6 @@
 # P01: wybór danych zastanych do studium przypadku
 
-**Stan:** pliki dostarczone przez właściciela odczytano 18 grudnia 2026 r.; przeprowadzono kontrolę struktury i kompletności, ale nie wykonano jeszcze analizy porównawczej. Dobór ELA jako studium wykonalny dla opisanych niżej ograniczeń. Pochodzenie deklarowane jako ELA; zgodność bajtów z bieżącym serwerem i edycja samych plików nie zostały niezależnie potwierdzone.
+**Stan:** pliki dostarczone przez właściciela odczytano 18 grudnia 2026 r.; przeprowadzono kontrolę struktury i kompletności oraz [eksploracyjną analizę porównawczą](ela-indicator-analysis.md). Dobór ELA jako studium wykonalny dla opisanych niżej ograniczeń. Pochodzenie deklarowane jako ELA; zgodność bajtów z bieżącym serwerem i edycja samych plików nie zostały niezależnie potwierdzone.
 
 ## Wybór i pytanie
 
