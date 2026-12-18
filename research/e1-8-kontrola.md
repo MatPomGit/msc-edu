@@ -1,0 +1,32 @@
+# E1.8: kontrola wyników i źródeł P01
+
+Data kontroli: 18 grudnia 2026 r. Stan manuskryptu: gałąź PR #14. Notatka robocza, nie bibliografia artykułu.
+
+## Odtworzenie wyników
+
+- Analiza `scripts/analyze_ela_indicators.py` odtworzona z przekazanego pliku CSV (SHA-256: `90dbc07dfdb773fc8ed0ddda9758d8228441c1d40bc73395ec54acd518c4420d`). Wybór: absolwenci 2023, drugi stopień, 283 uczelnie. Mediany WWZ i WWB: 0,86 i 0,59; 16 zer WWB. Mediana różnicy pozycji WWZ i WWB: 38; 185/283 zmienia pozycję o co najmniej 20 miejsc w porównaniu wag 50/50 i skrajnych.
+- Analiza wrażliwości: dla minimum 50 absolwentów 245 uczelni; mediana różnicy pozycji 35, mediana maksymalnej zmiany przy badanych wagach 24,5. Dla rocznika 2022 odpowiednio 281, 33 i 27. Wyniki opisują porównywane konfiguracje, a nie prawdopodobieństwo błędu rankingu.
+- Symulacja `scripts/simulate_edu_model.py` odtworzyła zapisany plik JSON. Przy 2000 powtórzeń wariant bliski dawał 834 błędne wybory; przy 80% braków procedura odraczała decyzję 1856 razy. W scenariuszu odtwarzania parametrów średnia oszacowania wynosiła 7,014 wobec wartości 7. To wyniki dla danych syntetycznych i określonych założeń, nie potwierdzenie skuteczności dydaktycznej.
+- Pochodzenie, wersja udostępnionego CSV, warunki ponownej publikacji i pełne mianowniki wskaźników wymagają potwierdzenia u dostawcy danych. Nie utożsamiać pliku z konkretną edycją systemu wyłącznie na podstawie zawartości.
+
+## Weryfikacja wybranych źródeł
+
+Sprawdzono stronę wydawcy lub instytucji i dostępny opis publikacji. Tabela nie oznacza przeczytania pełnych tekstów wszystkich pozycji ani końcowego audytu APA 7.
+
+| Twierdzenie lub obszar | Źródło i zakres kontroli |
+|---|---|
+| Praca dyplomowa i warunki ukończenia | [Prawo o szkolnictwie wyższym i nauce, art. 76](https://eli.gov.pl/eli/DU/2026/1362/ogl): sprawdzono przytoczony tekst przepisu w opublikowanym akcie. |
+| Trafność wnioskowania | [Kane, 2013](https://doi.org/10.1111/jedm.12000): sprawdzono opis publikacji dotyczący argumentu walidacyjnego. |
+| Różnicowe funkcjonowanie zadań | [Holland i Wainer, 1993](https://www.routledge.com/Differential-Item-Functioning-1st-Edition/Holland-Wainer/p/book/9780805809725): strona wydawcy potwierdza zakres DIF. [Lord, 1952](https://www.ets.org/research/policy_research_reports/publications/book/1952/hhfs.html) dotyczy teorii wyników testowych; sam nie jest wystarczającym źródłem dla DIF. |
+| Dopasowanie do deklarowanych stylów uczenia | [Rogowsky i in., 2015](https://doi.org/10.1037/a0037478): opis badania dotyczy testu hipotezy dopasowania, nie dowodzi jednakowej skuteczności metod dla wszystkich osób. |
+| Aktywne uczenie i ocena doświadczeń | [Deslauriers i in., 2019](https://doi.org/10.1073/pnas.1821936116): sprawdzono badanie empiryczne w określonym kontekście akademickim. Nie stanowi uniwersalnej oceny wszystkich wykładowców. |
+| Przypominanie i utrwalanie | [Roediger i Karpicke, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x); [Cepeda i in., 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x): zidentyfikowano badania odtwarzania i rozłożenia nauki w czasie. |
+| Obserwacja dydaktyki | [Hill i in., 2012](https://doi.org/10.3102/0013189X12437203): badanie dotyczy szkół, a nie estymacji efektu prowadzącego na uczelni. |
+| Manipulacje wynikami | [Dee i in., 2019](https://doi.org/10.1257/app.20170520): przykład egzaminów szkolnych w Nowym Jorku, nie dowód występowania tego mechanizmu w polskich uczelniach. |
+
+## Czynności przed przekazaniem do zewnętrznej recenzji
+
+1. Uzupełnić rzeczywistą kolekcję Zotero, wygenerować `references.bib` przez Better BibTeX oraz zamienić przypisy na cytowania i bibliografię zgodne z wymaganym stylem. Plik w repozytorium pozostaje znacznikiem konfiguracji, a nie kompletną bibliografią.
+2. Zweryfikować wszystkie pozostałe przypisy i teksty źródłowe, metadane APA 7, aktualność podstawy prawnej oraz pochodzenie i definicje danych ELA.
+3. Obejrzeć PDF strona po stronie: poprawna kompilacja nie jest kontrolą wizualną. Sprawdzić tabelę i łamanie wzorów, liczbę stron względem wybranego czasopisma i ewentualne ostrzeżenia składu.
+4. Przeprowadzić niezależny przegląd merytoryczny, szczególnie modeli pomiarowych i zakresu interpretacji porównań ELA. Bez tych kroków wersja pozostaje robocza.
