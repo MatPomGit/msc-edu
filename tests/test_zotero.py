@@ -30,7 +30,8 @@ class ZoteroContractTests(unittest.TestCase):
                       checker.validate_manuscript(self.paper))
 
     def test_matching_bibtex_passes(self):
-        (self.paper / "references.bib").write_text(
+        bib = self.paper / "references.bib"
+        bib.write_text(bib.read_text(encoding="utf-8") +
             "@article{valid2024, title={A bibliographic record}}\n", encoding="utf-8")
         m = self.paper / "main.tex"
         m.write_text(m.read_text() + r"\citep{valid2024}", encoding="utf-8")
@@ -116,7 +117,8 @@ class ZoteroContractTests(unittest.TestCase):
                       checker.validate_manuscript(self.paper))
 
     def test_citation_with_optional_natbib_note(self):
-        (self.paper / "references.bib").write_text(
+        bib = self.paper / "references.bib"
+        bib.write_text(bib.read_text(encoding="utf-8") +
             "@article{smith2024, title={Paper}}\n", encoding="utf-8")
         m = self.paper / "main.tex"
         m.write_text(m.read_text() + r"\citep[see][p. 12]{smith2024}",

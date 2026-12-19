@@ -7,7 +7,7 @@ Data kontroli: 18 grudnia 2026 r. Stan manuskryptu: gałąź PR #14. Notatka rob
 - Analiza `scripts/analyze_ela_indicators.py` odtworzona z przekazanego pliku CSV (SHA-256: `90dbc07dfdb773fc8ed0ddda9758d8228441c1d40bc73395ec54acd518c4420d`). Wybór: absolwenci 2023, drugi stopień, 283 uczelnie. Mediany WWZ i WWB: 0,86 i 0,59; 16 zer WWB. Mediana różnicy pozycji WWZ i WWB: 38; 185/283 zmienia pozycję o co najmniej 20 miejsc w porównaniu wag 50/50 i skrajnych.
 - Analiza wrażliwości: dla minimum 50 absolwentów 245 uczelni; mediana różnicy pozycji 35, mediana maksymalnej zmiany przy badanych wagach 24,5. Dla rocznika 2022 odpowiednio 281, 33 i 27. Wyniki opisują porównywane konfiguracje, a nie prawdopodobieństwo błędu rankingu.
 - Symulacja `scripts/simulate_edu_model.py` odtworzyła zapisany plik JSON. Przy 2000 powtórzeń wariant bliski dawał 834 błędne wybory; przy 80% braków procedura odraczała decyzję 1856 razy. W scenariuszu odtwarzania parametrów średnia oszacowania wynosiła 7,014 wobec wartości 7. To wyniki dla danych syntetycznych i określonych założeń, nie potwierdzenie skuteczności dydaktycznej.
-- Pochodzenie, wersja udostępnionego CSV, warunki ponownej publikacji i pełne mianowniki wskaźników wymagają potwierdzenia u dostawcy danych. Nie utożsamiać pliku z konkretną edycją systemu wyłącznie na podstawie zawartości.
+- 19 grudnia 2026 r. pobrano oficjalny CSV i słownik ELA XI. Ich sumy SHA-256 były zgodne z plikami analizowanymi; ponowne wykonanie analizy dało 283 jednostki i medianę 38 miejsc. Nie archiwizowano plików w Git. Pełne mianowniki uczelni pozostają niedostępne w agregatach.
 
 ## Weryfikacja wybranych źródeł
 
@@ -26,7 +26,7 @@ Sprawdzono stronę wydawcy lub instytucji i dostępny opis publikacji. Tabela ni
 
 ## Czynności przed przekazaniem do zewnętrznej recenzji
 
-1. Uzupełnić rzeczywistą kolekcję Zotero, wygenerować `references.bib` przez Better BibTeX oraz zamienić przypisy na cytowania i bibliografię zgodne z wymaganym stylem. Plik w repozytorium pozostaje znacznikiem konfiguracji, a nie kompletną bibliografią.
+1. Zaimportować istniejące rekordy do kolekcji Zotero, a po sprawdzeniu zgodności kluczy skonfigurować eksport `references.bib` przez Better BibTeX. Obecny BibTeX ma 37 cytowanych rekordów; nie jest eksportem z Zotero.
 2. Zweryfikować wszystkie pozostałe przypisy i teksty źródłowe, metadane APA 7, aktualność podstawy prawnej oraz pochodzenie i definicje danych ELA.
 3. Obejrzeć PDF strona po stronie: poprawna kompilacja nie jest kontrolą wizualną. Sprawdzić tabelę i łamanie wzorów, liczbę stron względem wybranego czasopisma i ewentualne ostrzeżenia składu.
 4. Przeprowadzić niezależny przegląd merytoryczny, szczególnie modeli pomiarowych i zakresu interpretacji porównań ELA. Bez tych kroków wersja pozostaje robocza.
@@ -37,3 +37,5 @@ Sprawdzono stronę wydawcy lub instytucji i dostępny opis publikacji. Tabela ni
 - Kontrola Zotero Desktop: profil nieodnaleziony, lokalne API i connector niedostępne. Nie utworzono kolekcji ani eksportu Better BibTeX; brak podstaw do ustawienia statusu synchronizacji jako skonfigurowanego.
 - PDF z commit `54bc8a8c8e9335bd78e538f472313fc2e22103a8`: 28 stron, kompilacja zakończona powodzeniem. Przejrzano miniatury wszystkich stron oraz powiększenia stron 1, 5, 18 i 28. Na stronie 5 stwierdzono nachodzenie tekstu w tabeli; zmieniono skład tabeli, a efekt wymaga ponownego sprawdzenia na aktualnym PDF. Łamanie wzoru dominacji na stronie 18 było czytelne.
 - Na stronie 28 brak końcowego wykazu literatury: jest to konsekwencja nieuzupełnionej bibliografii. Nie zatwierdza się zgodności z APA 7 ani gotowości do zgłoszenia. Nie wskazano docelowego czasopisma i jego limitu stron; nie wykonano niezależnej recenzji.
+
+- E1.9, 19 grudnia: bibliografię wygenerowano z metadanych Crossref i oficjalnych dokumentów instytucjonalnych; 37 pozycji, w tym 25 DOI. DOI pracy Rascha i in. potwierdzono jako 10.1126/science.1138581. Styl roboczy to autor–rok, nie końcowa walidacja APA 7; status Zotero pozostawiono niepotwierdzony.
