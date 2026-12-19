@@ -4,7 +4,7 @@
 
 **Pytanie:** Jak oceniać wskaźniki i reguły w odniesieniu do celów kształcenia, ich niepewności oraz warunków działania?
 
-**Podstawa teoretyczna:** cele kształcenia, wiedza i transfer, jakość procesu i skuteczność nauczania, trafność interpretacji, błąd względem odniesienia i niepewność. Zweryfikowane odsyłacze w szkicu podano w przypisach do czasu importu i eksportu bibliografii z Zotero.
+**Podstawa teoretyczna:** cele kształcenia, wiedza i transfer, jakość procesu i skuteczność nauczania, trafność interpretacji, błąd względem odniesienia i niepewność. Cytowania odsyłają do bibliografii w głównym tekście.
 
 **Planowany wkład:** ramy oceny granic stosowalności wskaźnika i decyzji oraz pierwsza ilustracja na dostępnych danych zastanych i symulacjach. Porównanie reguł względem niezależnego odniesienia pozostaje możliwym dalszym badaniem. Założenia i decyzje są opisane w [protokole](../../research/protocol.md) i [planie analiz](../../research/analysis-plan.md). Projekt pomiaru odniesienia opisano w [zadaniach autentycznych](../../research/reference-tasks.md).
 
@@ -18,4 +18,4 @@ Rysunki TikZ znajdują się wyłącznie w [figures/](figures/README.md). W `main
 
 ## Zotero
 
-Bibliografia `references.bib` jest przygotowana do autoeksportu z Zotero/Better BibTeX. Plik [zotero.json](zotero.json) zawiera tylko niesekretne ustawienia, a [instrukcja](../../docs/zotero.md) opisuje konfigurację `Keep updated`. Eksport wymaga lokalnej instalacji Zotero i nie jest jeszcze aktywny w szablonie. Nie edytuj generowanego pliku `.bib` ręcznie.
+Bibliografię roboczą (37 cytowanych rekordów) wygenerowano z metadanych Crossref i oficjalnych dokumentów instytucjonalnych. Plik [zotero.json](zotero.json) zawiera tylko niesekretne ustawienia, a [instrukcja](../../docs/zotero.md) opisuje konfigurację `Keep updated`. Autoeksport Zotero nie jest skonfigurowany; przed jego uruchomieniem należy zachować zgodność kluczy cytowań. Nie edytuj generowanego pliku `.bib` ręcznie.
