@@ -7,7 +7,7 @@
 | Uczestnicy | Reidentyfikacja, naruszenie zgód, utrata poufności | Protokół, podstawa RODO, uprawnienia i retencja |
 | Aparatura | Niezwalidowane parametry lub błędna kalibracja | Model urządzenia, SDK, test fizyczny, log bez danych osobowych |
 | Analiza | Zanieczyszczenie danych, niewłaściwe wyłączenia, brak reprodukowalności | SAP, źródło, SHA, raport, wersje |
-| Bibliografia | Ujawnione załączniki lub nieprawdziwe cytowania | Test Zotero i źródła referencji |
+| Bibliografia | Ujawnione załączniki lub nieprawdziwe cytowania | Kontrola bibliografii i źródła referencji |
 | CI | Niezaufany kod, sekrety, runner produkcyjny | Izolacja, minimalne uprawnienia, polityka kosztów |
 | Pages | Upowszechnienie wewnętrznych instrukcji i danych z prywatnego repo | Jawna allowlista, recenzja HTML i widoczności |
 

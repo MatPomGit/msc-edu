@@ -16,6 +16,4 @@
 
 Rysunki TikZ znajdują się wyłącznie w [figures/](figures/README.md). W `main.tex` umieszczaj jedynie odwołania, np. `\input{figures/study-workflow.tex}`. Każdy rysunek ma osobny podpis i etykietę; rysunek jest schematem planowanej procedury, nie wynikiem empirycznym.
 
-## Zotero
-
-Bibliografię roboczą (37 cytowanych rekordów) wygenerowano z metadanych Crossref i oficjalnych dokumentów instytucjonalnych. Plik [zotero.json](zotero.json) zawiera tylko niesekretne ustawienia, a [instrukcja](../../docs/zotero.md) opisuje konfigurację `Keep updated`. Autoeksport Zotero nie jest skonfigurowany; przed jego uruchomieniem należy zachować zgodność kluczy cytowań. Nie edytuj generowanego pliku `.bib` ręcznie.
+Docelowe czasopismo: EDUKACJA (IBE PIB). [Pakiet zgłoszeniowy i instrukcja](submission/README.md).

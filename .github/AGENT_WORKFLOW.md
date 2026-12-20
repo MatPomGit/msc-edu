@@ -8,13 +8,13 @@ Zweryfikuj rzeczywistą default branch, aktualny SHA, Issues/PR/drafty, zależno
 
 ## Implementacja i nauka
 
-Wprowadzaj minimalne, odwracalne zmiany z testami. Nie uznawaj nowego pytania badawczego za część zatwierdzonego protokołu bez zapisu decyzji. Nie twórz duplikatów manuskryptów, narzędzi, rejestrów ani alternatywnych źródeł jednego artykułu. LaTeX i `references.bib` są domyślne, TikZ pozostaje w `figures/`, a eksport Zotero nie jest edytowany ręcznie. Dane rzeczywiste nie są dostępne dla nieuprawnionych agentów; testy na syntetycznych nie oznaczają pomiaru fizycznego.
+Wprowadzaj minimalne, odwracalne zmiany z testami. Nie uznawaj nowego pytania badawczego za część zatwierdzonego protokołu bez zapisu decyzji. Nie twórz duplikatów manuskryptów, narzędzi, rejestrów ani alternatywnych źródeł jednego artykułu. LaTeX i `references.bib` są domyślne, TikZ pozostaje w `figures/`, a eksport bibliografii nie jest edytowany ręcznie. Dane rzeczywiste nie są dostępne dla nieuprawnionych agentów; testy na syntetycznych nie oznaczają pomiaru fizycznego.
 
 Szablony dokumentów uzupełniaj razem z rzeczywistymi zmianami. Architektura i ADR opisują granice informatyczne; protokół i `research/decisions.md` opisują naukę. Stosuj [budżety znaków](../docs/documentation.md), nie usuwając wymaganej treści naukowej.
 
 ## Testy i recenzja
 
-Kontrole szkieletu: `python scripts/validate_repository.py --root . --phase scaffold`, `python scripts/validate_documentation.py`, `python scripts/validate_pages.py`, `python scripts/check_zotero.py --root .` oraz `python -m unittest discover -s tests -v`. Na CI nie uruchamiaj nieznanych skryptów z nieufnego PR z dostępem do sekretów/stałego runnera. Dla realnego manuskryptu sprawdź osobno PDF/LaTeX/BibTeX, wyniki liczbowe, dane i zgodność z profilem czasopisma.
+Kontrole szkieletu: `python scripts/validate_repository.py --root . --phase scaffold`, `python scripts/validate_documentation.py`, `python scripts/validate_pages.py`, `python scripts/check_bibliography.py --root .` oraz `python -m unittest discover -s tests -v`. Na CI nie uruchamiaj nieznanych skryptów z nieufnego PR z dostępem do sekretów/stałego runnera. Dla realnego manuskryptu sprawdź osobno PDF/LaTeX/BibTeX, wyniki liczbowe, dane i zgodność z profilem czasopisma.
 
 **Prywatne repozytoria:** domyślny job Actions jest `SKIPPED`; nie jest to `PASS`. Przed merge zmian R2/R3 wymagaj niezależnie zapisanych wyników kompletu wyżej wymienionych testów na exact HEAD w zatwierdzonym, izolowanym środowisku. Bez tych dowodów oznacz `BLOCKED`, nie obchodź bramki przez bezpośredni push. Nie uruchamiaj niezaufanych PR na stałym runnerze ani nie używaj płatnego CI bez zgody. Szczegóły: [konfiguracja](../TEMPLATE_SETUP.md).
 

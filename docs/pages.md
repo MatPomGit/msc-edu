@@ -4,7 +4,7 @@
 
 ## 1. Architektura publikacji
 
-Treści publiczne umieszczaj **wyłącznie w `site/`** i jawnie zatwierdzaj w `config/pages-policy.json`. `mkdocs.yml` określa `docs_dir: site` oraz `site_dir: build/site`. Katalog `docs/` służy wewnętrznym dokumentom technicznym i redakcyjnym, `research/` zawiera protokół, etykę i plan analiz, a `manuscripts/` kanoniczne źródła tekstów. Nie kopiuj tych katalogów ani `.github/`, `AGENTS.md`, `data/`, `results/`, prywatnych logów, plików Zotero i dowodów redakcyjnych do witryny.
+Treści publiczne umieszczaj **wyłącznie w `site/`** i jawnie zatwierdzaj w `config/pages-policy.json`. `mkdocs.yml` określa `docs_dir: site` oraz `site_dir: build/site`. Katalog `docs/` służy wewnętrznym dokumentom technicznym i redakcyjnym, `research/` zawiera protokół, etykę i plan analiz, a `manuscripts/` kanoniczne źródła tekstów. Nie kopiuj tych katalogów ani `.github/`, `AGENTS.md`, `data/`, `results/`, prywatnych logów, plików bibliografii i dowodów redakcyjnych do witryny.
 
 **Nie wolno włączać GitHub Pages z `Deploy from a branch` wskazującego `main`, `/docs` ani root.** Dopuszczalny jest jedynie osobno zatwierdzony deployment gotowego katalogu `build/site/` (przez kontrolowany artefakt GitHub Actions lub dedykowaną gałąź zawierającą wyłącznie sprawdzone zasoby). W repozytorium prywatnym sprawdź rzeczywistą widoczność witryny: prywatność kodu **nie gwarantuje** prywatności Pages. W razie wątpliwości nie publikuj.
 
@@ -18,7 +18,7 @@ Strona jest skierowana do osób spoza zespołu. Wyjaśnia pytanie naukowe, uzasa
 | Założenia i metodologia | Projekt badawczy, populacja/próba, typ pomiaru, ogólna procedura i plan analizy w zakresie zatwierdzonym do ujawnienia |
 | Wyniki | Tylko rzeczywiste wyniki z zatwierdzonymi tabelami, wykresami i ograniczeniami; wyraźnie odróżnij pilotaż od badania głównego |
 | Publikacje | Manuskrypty `P01…` z potwierdzonym etapem, autorami, DOI, preprintem lub odnośnikiem do legalnej wersji |
-| Bibliografia | Rzeczywiście cytowane, zweryfikowane publikacje; bez prywatnych notatek z Zotero |
+| Bibliografia | Rzeczywiście cytowane, zweryfikowane publikacje; bez prywatnych notatek bibliograficznych |
 | Otwarta nauka | Dostępne prerejestracje, zatwierdzone materiały i dane, repozytorium, licencja oraz ograniczenia dostępu |
 
 Nie twórz pustych zakładek, instrukcji dla agentów AI, promptów, uwag redakcyjnych i komentarzy dla właściciela. Zakaz `CONTRIBUTING` oraz niepotwierdzonych deklaracji etycznych, rekrutacyjnych, klinicznych i wydawniczych. Wyjaśnienia mają być neutralne, spójne i zrozumiałe, bez paternalistycznych zastrzeżeń nieadekwatnych do odbiorcy.

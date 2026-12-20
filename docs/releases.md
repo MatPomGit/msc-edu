@@ -24,9 +24,9 @@
 
 ## 3. Kompletny pakiet źródłowy manuskryptu
 
-Kanoniczna lokalizacja wynika z `PROJECT_STATE.yaml:manuscript_source` (dla nowego wzorca `manuscripts/P01/main.tex`); `bibliography_path` wskazuje bibliografię. Dla LaTeX uwzględnij wszystkie referencje `\input` i `figures/*.tex`, źródła rysunków, legalnie dystrybuowane `.cls/.sty`, bibliografię `references.bib` i metadane Zotero/Better BibTeX bez notatek, prywatnych załączników i tokenów. QMD jest dopuszczalne wyłącznie po jawnym wyborze; nie twórz dwóch niezależnych kanonicznych tekstów.
+Kanoniczna lokalizacja wynika z `PROJECT_STATE.yaml:manuscript_source` (dla nowego wzorca `manuscripts/P01/main.tex`); `bibliography_path` wskazuje bibliografię. Dla LaTeX uwzględnij wszystkie referencje `\input` i `figures/*.tex`, źródła rysunków, legalnie dystrybuowane `.cls/.sty`, bibliografię `references.bib` i metadane BibTeX bez notatek, prywatnych załączników i tokenów. QMD jest dopuszczalne wyłącznie po jawnym wyborze; nie twórz dwóch niezależnych kanonicznych tekstów.
 
-Przed zatwierdzeniem wykonaj `python scripts/check_zotero.py --root . --require-setup` (gdy bibliografia rzeczywiście skonfigurowana) oraz kompilację odpowiedniego dokumentu w izolowanym środowisku, np. `latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex` w katalogu manuskryptu. Zapisz wersję TeX Live, profil czasopisma, log, wynik kompilacji, SHA PDF i test otwarcia pełnego dokumentu. Domyślne CI szablonu **nie wykonuje** kompilacji LaTeX i nie może jej poświadczyć.
+Przed zatwierdzeniem wykonaj `python scripts/check_bibliography.py --root .` (gdy bibliografia rzeczywiście skonfigurowana) oraz kompilację odpowiedniego dokumentu w izolowanym środowisku, np. `latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex` w katalogu manuskryptu. Zapisz wersję TeX Live, profil czasopisma, log, wynik kompilacji, SHA PDF i test otwarcia pełnego dokumentu. Domyślne CI szablonu **nie wykonuje** kompilacji LaTeX i nie może jej poświadczyć.
 
 Oficjalny profil czasopisma, dokumenty etyczne, sekcje o danych, autorstwie i finansowaniu należy zweryfikować indywidualnie. Szablony wydawców mogą ograniczać prawo do publicznej dystrybucji skompilowanego PDF. Wytyczne: [profile czasopism](journal-formats.md).
 

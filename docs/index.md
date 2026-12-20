@@ -10,5 +10,4 @@ Ten katalog przechowuje informacje naukowe, techniczne i operacyjne, które **ni
 - [Wydania naukowe i artefakty](releases.md)
 - [Limity dokumentacji](documentation.md)
 - [Formaty czasopism](journal-formats.md)
-- [Zotero](zotero.md)
 - [Stan artefaktów](outputs.md)

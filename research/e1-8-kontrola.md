@@ -26,23 +26,22 @@ Sprawdzono stronę wydawcy lub instytucji i dostępny opis publikacji. Tabela ni
 
 ## Czynności przed przekazaniem do zewnętrznej recenzji
 
-1. Zaimportować istniejące rekordy do kolekcji Zotero, a po sprawdzeniu zgodności kluczy skonfigurować eksport `references.bib` przez Better BibTeX. Obecny BibTeX ma 37 cytowanych rekordów; nie jest eksportem z Zotero.
+1. Sprawdzić zgodność 37 rekordów bibliografii ze stylem docelowego czasopisma.
 2. Zweryfikować wszystkie pozostałe przypisy i teksty źródłowe, metadane APA 7, aktualność podstawy prawnej oraz pochodzenie i definicje danych ELA.
 3. Obejrzeć PDF strona po stronie: poprawna kompilacja nie jest kontrolą wizualną. Sprawdzić tabelę i łamanie wzorów, liczbę stron względem wybranego czasopisma i ewentualne ostrzeżenia składu.
 4. Przeprowadzić niezależny przegląd merytoryczny, szczególnie modeli pomiarowych i zakresu interpretacji porównań ELA. Bez tych kroków wersja pozostaje robocza.
 
 ## Przegląd E1.9
 
-- `research/p01-doi.txt` zawiera 25 DOI wyodrębnionych z przypisów i odnośników JCGM. Lista służy przygotowaniu kolekcji Zotero, nie jest kompletną bibliografią ani potwierdzeniem poprawności wszystkich metadanych. Źródła bez DOI, w tym Lord (1952), Holland i Wainer (1993), dokumenty ELA, PRz, EROD i akt prawny, wymagają osobnych rekordów.
-- Kontrola Zotero Desktop: profil nieodnaleziony, lokalne API i connector niedostępne. Nie utworzono kolekcji ani eksportu Better BibTeX; brak podstaw do ustawienia statusu synchronizacji jako skonfigurowanego.
+- `research/p01-doi.txt` zawiera 25 DOI wyodrębnionych z przypisów i odnośników JCGM. Lista służy audytowi identyfikatorów, nie jest kompletną bibliografią ani potwierdzeniem poprawności wszystkich metadanych. Źródła bez DOI, w tym Lord (1952), Holland i Wainer (1993), dokumenty ELA, PRz, EROD i akt prawny, wymagają osobnych rekordów.
 - PDF z commit `54bc8a8c8e9335bd78e538f472313fc2e22103a8`: 28 stron, kompilacja zakończona powodzeniem. Przejrzano miniatury wszystkich stron oraz powiększenia stron 1, 5, 18 i 28. Na stronie 5 stwierdzono nachodzenie tekstu w tabeli; zmieniono skład tabeli, a efekt wymaga ponownego sprawdzenia na aktualnym PDF. Łamanie wzoru dominacji na stronie 18 było czytelne.
 - Na stronie 28 brak końcowego wykazu literatury: jest to konsekwencja nieuzupełnionej bibliografii. Nie zatwierdza się zgodności z APA 7 ani gotowości do zgłoszenia. Nie wskazano docelowego czasopisma i jego limitu stron; nie wykonano niezależnej recenzji.
 
-- E1.9, 19 grudnia: bibliografię wygenerowano z metadanych Crossref i oficjalnych dokumentów instytucjonalnych; 37 pozycji, w tym 25 DOI. DOI pracy Rascha i in. potwierdzono jako 10.1126/science.1138581. Styl roboczy to autor–rok, nie końcowa walidacja APA 7; status Zotero pozostawiono niepotwierdzony.
+- E1.9, 19 grudnia: bibliografię wygenerowano z metadanych Crossref i oficjalnych dokumentów instytucjonalnych; 37 pozycji, w tym 25 DOI. DOI pracy Rascha i in. potwierdzono jako 10.1126/science.1138581. Styl roboczy to autor–rok, nie końcowa walidacja APA 7.
 
 ## Odbiór po scaleniu #15, 20 grudnia 2026 r.
 
 - Baza kontroli: bb0ee80885e918d0f7d2d72ac0a75e7fe0dd5b5f. Związek wyników artykułu z plikami, wersją i komendami podano w [rejestrze dowodów](evidence-register.csv). Dane źródłowe pozostały poza Git.
 - ELA: ponownie pobrano oficjalny CSV i potwierdzono sumę SHA-256. Dla II stopnia odtworzono: 2023 bez progu (283 uczelnie; 38 i 27,5 miejsca), 2023 z progiem 50 absolwentów (245; 35 i 24,5), 2022 bez progu (281; 33 i 27). Pary wyników oznaczają medianę różnicy rang WWZ i WWB oraz medianę większego z dwóch przesunięć od wag równych do skrajnych. Osobny rachunek rang oparty na porównaniach parami zwrócił te same wartości.
 - Symulacja: pełny JSON odtworzono bajtowo przed i po korekcie obsługi remisu wzorca. Remis wykonalnych wariantów nie jest brakiem wariantu, a remis dwóch gorszych opcji nie unieważnia wygranej trzeciej. Wyniki opublikowanych scenariuszy nie zmieniły się.
-- Wnioski oddzielają utrzymanie dobrze uzasadnionego wskaźnika, ograniczenie jego użycia, uzupełnienie dowodów i zmianę reguły. Odbiór techniczny i numeryczny nie zastępuje niezależnej recenzji naukowej. Autoeksport Zotero pozostaje niepotwierdzony; profil i limit stron zależą od docelowego czasopisma.
+- Wnioski oddzielają utrzymanie dobrze uzasadnionego wskaźnika, ograniczenie jego użycia, uzupełnienie dowodów i zmianę reguły. Odbiór techniczny i numeryczny nie zastępuje niezależnej recenzji naukowej. Pakiet docelowy opracowano według profilu opisanego w katalogu zgłoszenia.
