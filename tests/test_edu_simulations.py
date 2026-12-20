@@ -14,6 +14,20 @@ class EducationSimulationTests(unittest.TestCase):
         self.assertIsNone(choose({"A": (1, 1), "B": (1, 1)}, costs, 3, 0.5))
         self.assertIsNone(choose({"A": None, "B": (1, 1)}, costs, 3, 0.5))
 
+    def test_tied_reference_is_feasible_but_has_no_unique_answer(self):
+        tied = {"A": (60, 70, 50, 2), "B": (65, 50, 70, 2)}
+        result = experiment(random.Random(4), tied, 20, 40, 0.0, 0.5, 2)
+        self.assertTrue(result["wykonalne"])
+        self.assertIsNone(result["oracle"])
+        self.assertEqual(result["powod"], "remis_wzorca")
+
+    def test_choose_only_checks_ties_at_the_top(self):
+        costs = dict.fromkeys(("A", "B", "C"), 1)
+        self.assertEqual(choose({"A": (1, 1), "B": (1, 1), "C": (2, 2)},
+                                costs, 1, 0.5), "C")
+        self.assertIsNone(choose({"A": (1, 1), "B": (2, 2), "C": (2, 2)},
+                                 costs, 1, 0.5))
+
     def test_weights_change_tradeoff_decision(self):
         means = {"A": (75, 40), "B": (55, 70)}
         self.assertEqual(choose(means, {"A": 2, "B": 3}, 3, 0.75), "A")
