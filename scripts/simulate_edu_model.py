@@ -27,9 +27,9 @@ def choose(means, costs, budget, weight):
         return None
     scores = {key: weight * means[key][0] + (1 - weight) * means[key][1]
               for key in feasible}
-    if scores[feasible[0]] == scores[feasible[1]]:
-        return None
-    return max(scores, key=scores.get)
+    best_score = max(scores.values())
+    winners = [key for key, score in scores.items() if score == best_score]
+    return winners[0] if len(winners) == 1 else None
 
 
 def experiment(rng, scenario, repetitions, n, missing, weight, budget):
@@ -38,7 +38,11 @@ def experiment(rng, scenario, repetitions, n, missing, weight, budget):
     cost = {k: v[3] for k, v in scenario.items()}
     oracle = choose(truth, cost, budget, weight)
     if oracle is None:
-        return {"wykonalne": False, "oracle": None, "powtorzenia": repetitions}
+        feasible = any(value <= budget for value in cost.values())
+        result = {"wykonalne": feasible, "oracle": None, "powtorzenia": repetitions}
+        if feasible:
+            result["powod"] = "remis_wzorca"
+        return result
     for _ in range(repetitions):
         observed = {}
         for variant, values in scenario.items():
