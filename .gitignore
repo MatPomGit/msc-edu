@@ -29,9 +29,6 @@ build/
 dist/
 .DS_Store
 
-# Lokalna baza i rozszerzenia Zotero nie należą do repozytorium.
-zotero.sqlite*
-*.xpi
 manuscripts/P01/main.aux
 manuscripts/P01/main.fdb_latexmk
 manuscripts/P01/main.fls

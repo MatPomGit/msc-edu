@@ -1,18 +1,12 @@
 #!/usr/bin/env python3
-"""Offline Zotero/Better BibTeX bibliographic contract (no Zotero API or login)."""
+"""Offline validation of versioned BibTeX and manuscript citations."""
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 from pathlib import Path
 
-FIELDS = {
-    "schema_version", "manager", "exporter", "bibliography",
-    "auto_export_status", "keep_updated_required", "export_notes",
-    "export_attachments", "export_annotations",
-}
 BIB_START = re.compile(r"(?im)^[ \t]*@([A-Za-z]+)\s*[{(]")
 BIB_ENTRY = re.compile(r"(?im)^[ \t]*@([A-Za-z]+)\s*[{(]\s*([^,\s{}()]+)\s*,")
 BIB_SPECIAL = {"string", "preamble", "comment"}
@@ -84,53 +78,21 @@ def bibliography_keys(content: str) -> tuple[set[str], list[str]]:
     return found, errors
 
 
-def validate_manuscript(manuscript: Path, require_setup: bool = False) -> list[str]:
+def validate_manuscript(manuscript: Path) -> list[str]:
     errors = []
-    config_file = manuscript / "zotero.json"
-    if config_file.is_symlink() or not config_file.is_file():
-        return ["Missing Zotero descriptor: zotero.json"]
-    try:
-        if config_file.stat().st_size > 20_000:
-            raise ValueError("Descriptor exceeds size limit")
-        cfg = json.loads(config_file.read_text(encoding="utf-8"))
-        if not isinstance(cfg, dict):
-            raise ValueError("Expected JSON object")
-    except (OSError, UnicodeError, ValueError):
-        return ["Invalid Zotero descriptor"]
-    if set(cfg) - FIELDS:
-        errors.append("Unexpected Zotero settings; credentials and IDs are forbidden")
-    if cfg.get("schema_version") != 1 or cfg.get("manager") != "zotero":
-        errors.append("Invalid Zotero descriptor schema or manager")
-    if cfg.get("exporter") != "Better BibTeX":
-        errors.append("Use Better BibTeX translator for BibTeX/natbib")
-    if cfg.get("auto_export_status") not in ("configured", "not_configured"):
-        errors.append("Invalid Zotero auto-export status")
-    for name, expected in (
-        ("keep_updated_required", True),
-        ("export_notes", False),
-        ("export_attachments", False),
-        ("export_annotations", False),
-    ):
-        if cfg.get(name) is not expected:
-            errors.append(f"Unsafe Zotero export option: {name}")
-    filename = cfg.get("bibliography")
-    if (not isinstance(filename, str) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.bib", filename)
-            or filename.startswith(".")):
-        return sorted(set(errors + ["Unsafe Zotero bibliography filename"]))
+    filename = "references.bib"
     bib = manuscript / filename
     if bib.is_symlink() or not bib.is_file():
-        return sorted(set(errors + [f"Missing Zotero bibliography: {filename}"]))
+        return sorted(set(errors + [f"Missing bibliography: {filename}"]))
     if bib.stat().st_size > 8_000_000:
-        return sorted(set(errors + ["Zotero bibliography exceeds review size limit"]))
+        return sorted(set(errors + ["Bibliography exceeds review size limit"]))
     try:
         available, issues = bibliography_keys(bib.read_text(encoding="utf-8"))
         needed = used_keys(manuscript)
     except (OSError, UnicodeError):
         return sorted(set(errors + ["Unreadable bibliography/manuscript source"]))
     errors.extend(issues)
-    errors.extend(f"Missing Zotero citation key: {key}" for key in sorted(needed - available))
-    # Prevent a valid Zotero export from silently differing from the BibTeX
-    # resource actually used by the primary LaTeX manuscript.
+    errors.extend(f"Missing citation key: {key}" for key in sorted(needed - available))
     main_tex = manuscript / "main.tex"
     if main_tex.is_file() and not main_tex.is_symlink():
         declarations = re.findall(
@@ -140,40 +102,36 @@ def validate_manuscript(manuscript: Path, require_setup: bool = False) -> list[s
         if declarations:
             declared = {part.strip() for item in declarations
                         for part in item.split(",") if part.strip()}
-            if Path(filename).stem not in declared:
-                errors.append("LaTeX bibliography disagrees with Zotero export filename")
-    if require_setup:
-        if cfg.get("auto_export_status") != "configured":
-            errors.append("Zotero auto-export setup not confirmed by owner")
-        if not available:
-            errors.append("No bibliography entries exported from Zotero")
+            if declared != {Path(filename).stem}:
+                errors.append("LaTeX bibliography must use references.bib")
+    if needed and not available:
+        errors.append("Bibliography is empty for cited manuscript")
     return sorted(set(errors))
 
 
-def validate_root(root: Path, require_setup: bool = False) -> tuple[list[str], int]:
+def validate_root(root: Path) -> tuple[list[str], int]:
     errors: list[str] = []
     found = 0
     manuscript_root = root / "manuscripts"
     if not manuscript_root.is_dir():
         return errors, found
     for path in sorted(manuscript_root.iterdir()):
-        if path.is_symlink() or not path.is_dir() or not (path / "zotero.json").exists():
+        if path.is_symlink() or not path.is_dir() or not (path / "main.tex").is_file():
             continue
         found += 1
-        errors.extend(f"{path.name}: {issue}" for issue in validate_manuscript(path, require_setup))
+        errors.extend(f"{path.name}: {issue}" for issue in validate_manuscript(path))
     return errors, found
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--require-setup", action="store_true")
     args = parser.parse_args(argv)
-    problems, count = validate_root(args.root, args.require_setup)
+    problems, count = validate_root(args.root)
     for issue in problems:
         print("FAIL:", issue)
-    print(f"zotero-contract: {'FAIL' if problems else 'PASS'};"
-          f" manuscripts_with_descriptor={count}; Zotero live sync NOT_VERIFIED")
+    print(f"bibliography-contract: {'FAIL' if problems else 'PASS'};"
+          f" manuscripts={count}")
     return 1 if problems else 0
 
 

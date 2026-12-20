@@ -17,7 +17,7 @@
 
 14. Wszystkie rysunki TikZ zapisuj jako osobne, wersjonowane pliki w `manuscripts/<ID>/figures/*.tex` i dołączaj z `main.tex` wyłącznie za pomocą `\input{figures/nazwa.tex}`. Nie zapisuj `tikzpicture` ani `\tikz{...}` w `main.tex`; skomplikowane makra rysunków też trzymaj poza plikiem głównym. Zachowaj podpisy, etykiety, źródło danych i prawa do figur. Upewnij się, że archiwum zgłoszenia zawiera wszystkie dołączane źródła.
 
-15. Preferowana bibliografia manuskryptu to Zotero + Better BibTeX (jedna kolekcja i eksport `Keep updated` do `references.bib` na artykuł). Plik `.bib` jest generowany i wersjonowany w Git; nie poprawiaj go ręcznie. Nie dodawaj do repozytorium baz Zotero, kluczy API, notatek, adnotacji ani prywatnych załączników. Kontroluj cytowania poleceniem `python scripts/check_zotero.py --root .` i nie nazywaj testu offline potwierdzeniem synchronizacji Zotero. Zobacz `docs/zotero.md`.
+15. Kanoniczną bibliografią jest wersjonowany plik references.bib. Sprawdzaj zgodność kluczy i obecność prywatnych pól poleceniem python scripts/check_bibliography.py --root . Nie wymaga to żadnego menedżera bibliografii.
 
 
 ## Operacyjne reguły pracy agentów (R0–R3)

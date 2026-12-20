@@ -51,6 +51,6 @@ Wszystkie rysunki TikZ tworzy się poza `main.tex`, w katalogu `manuscripts/P01/
 
 Do paczki redakcyjnej dla MDPI, Elsevier i Springer Nature dołączaj **wszystkie źródła rysunków**, bibliografię, niezbędne pliki pomocnicze oraz wymagane przez konkretne czasopismo osobne wersje ilustracji. Jeśli redakcja żąda TIFF/EPS/PDF, przygotuj zewnętrzną grafikę z zatwierdzonego źródła TikZ, a nie zastępuj nim źródła. Nie publikuj rysunków zawierających dane chronione ani hipotetycznych wyników jako wyników empirycznych.
 
-## Zotero i bibliografia
+## EDUKACJA (IBE PIB): P01
 
-Dla nowych manuskryptów preferowane jest Zotero + Better BibTeX z autoeksportem do wersjonowanego `references.bib`. Wybór klasy wydawcy zmienia styl cytowań, nie źródło metadanych. Nie przełączaj automatycznie BibTeX na Biber/BibLaTeX bez sprawdzenia szablonu konkretnego czasopisma. Instrukcje: [docs/zotero.md](zotero.md).
+Źródło pozostaje w LaTeX i BibTeX; dokument Word jest wersją redakcyjną. Zakres, pliki i [wymagania zgłoszenia](../manuscripts/P01/submission/README.md) zapisano przy manuskrypcie. Kontrola odsyłaczy: python scripts/check_bibliography.py --root .

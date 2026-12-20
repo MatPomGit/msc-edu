@@ -16,9 +16,7 @@ manuscript_root: manuscripts
 manuscript_format: latex
 manuscript_source: manuscripts/P01/main.tex
 bibliography_path: manuscripts/P01/references.bib
-bibliography_manager: zotero
-bibliography_exporter: better-bibtex
-journal_profile: generic-latex
+journal_profile: ibe-edukacja-docx
 protocol_path: research/protocol.md
 analysis_plan_path: research/analysis-plan.md
 data_management_path: research/data-management.md
@@ -31,4 +29,4 @@ publication_tracks:
     doi: null
     preprint: null
 known_blockers: []
-next_action: complete_zotero_export_and_review_bibliography
+next_action: verify_author_declarations_and_submit_to_ibe_edukacja

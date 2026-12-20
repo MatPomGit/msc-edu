@@ -39,8 +39,8 @@ jobs:
         run: python3 -B scripts/validate_documentation.py
       - name: Check public Pages boundary
         run: python3 -B scripts/validate_pages.py
-      - name: Check Zotero bibliographies offline
-        run: python3 -B scripts/check_zotero.py --root .
+      - name: Check BibTeX citations offline
+        run: python3 -B scripts/check_bibliography.py --root .
       - name: Run offline unit tests
         run: python3 -B -m unittest discover -s tests -v
       - name: Build public Pages with pinned MkDocs, no deployment

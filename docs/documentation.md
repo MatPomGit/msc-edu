@@ -28,7 +28,7 @@ Kanoniczne źródła prawdy są rozdzielone: [README](../README.md) opisuje proj
 
 **Pierwsza analiza:** uzupełnij przepływy i parametry, SHA kodu, dane wejściowe, plan kontroli jakości, status wyników i dowody. Nie dopisuj fikcyjnych cytowań ani pomiarów.
 
-**Manuskrypt i zgłoszenie:** wykorzystuj jeden kanoniczny LaTeX/BibTeX na artykuł, rysunki TikZ w `figures/` i osobne profile redakcyjne. Weryfikuj przypisy Zotero, kompilację, wydawnicze warunki licencji i prawa do danych. `QMD` dopuszczaj wyłącznie po świadomym wyborze.
+**Manuskrypt i zgłoszenie:** wykorzystuj jeden kanoniczny LaTeX/BibTeX na artykuł, rysunki TikZ w `figures/` i osobne profile redakcyjne. Weryfikuj cytowania BibTeX, kompilację, wydawnicze warunki licencji i prawa do danych. `QMD` dopuszczaj wyłącznie po świadomym wyborze.
 
 **Publikacja Pages:** pisz wyłącznie w `site/`, na podstawie zatwierdzonych faktów. Nie kopiuj `docs/`, protokołów, notatek redakcyjnych i instrukcji do agentów. Kontroluj zawartość, linki i widoczność witryny, szczególnie przy prywatnym repozytorium. Pełna polityka: [GitHub Pages](pages.md).
 

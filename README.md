@@ -49,7 +49,3 @@ python scripts/validate_repository.py --root . --phase publish
 ## Własność i licencja
 
 Przed publikacją ustal autorstwo, instytucję, licencję kodu, prawne podstawy udostępniania materiałów i ewentualne licencje kwestionariuszy. Własny kod i dokumentacja szablonu są objęte Apache-2.0. Nie rozciąga to licencji na nowe manuskrypty, kwestionariusze, dane ani materiały osób trzecich. Zob. [NOTICE](NOTICE).
-
-## Zotero i bibliografia
-
-Zotero + Better BibTeX pozwala automatycznie eksportować odrębną kolekcję manuskryptu do `manuscripts/P01/references.bib`. CI sprawdza spójność cytowań lokalnie, bez konta i API. Konfiguracja: [docs/zotero.md](docs/zotero.md); komenda: `python scripts/check_zotero.py --root .`.
