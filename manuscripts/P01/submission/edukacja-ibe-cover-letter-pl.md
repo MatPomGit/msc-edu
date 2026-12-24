@@ -1,4 +1,4 @@
-# Szablon listu przewodniego (*Edukacja*, IBE PIB)
+# List przewodni (*Edukacja*, IBE PIB)
 
 Szanowna Redakcjo Kwartalnika „Edukacja”,
 
@@ -14,7 +14,10 @@ Oświadczam, że tekst jest oryginalny, nie był wcześniej publikowany ani nie 
 Proszę o potwierdzenie otrzymania zgłoszenia.
 
 Z wyrazami szacunku,
-[UZUPEŁNIĆ: imię i nazwisko, stopień/tytuł naukowy]
-[UZUPEŁNIĆ: afiliacja]
-[UZUPEŁNIĆ: e-mail, ORCID]
-[UZUPEŁNIĆ: data]
+dr inż. Mateusz Pomianek
+Adiunkt, Katedra Informatyki i Automatyki
+Politechnika Rzeszowska im. Ignacego Łukasiewicza
+al. Powstańców Warszawy 12, 35-959 Rzeszów
+m.pomianek@prz.edu.pl
+ORCID: 0000-0001-7769-8919
+2026-12-24 (zaktualizować przy faktycznej wysyłce)
