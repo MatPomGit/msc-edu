@@ -22,3 +22,10 @@ Plik `docs/journal-formats.md` opisuje ogólne profile formatów LaTeX/wydawców
 
 - Wybrać ścieżkę zgodnie z priorytetem: szybkie zgłoszenie PL (40 pkt) vs przekład i zgłoszenie międzynarodowe EN (140 pkt).
 - Przed wysyłką potwierdzić bieżącą punktację MNiSW, brak opłat (zero-spend), wytyczne redakcyjne dla abstraktu/bibliografii oraz zgodność stylu cytowań.
+
+## Decyzja właściciela (2026-12-24)
+
+Wybrano ścieżkę **szybkiego zgłoszenia po polsku** (NOT_SUBMITTED, nie wysłano jeszcze do redakcji):
+- **Primary:** *Edukacja* (IBE PIB, 40 pkt MNiSW wg wykazu z 5.01.2024).
+- **Backup:** *e-mentor* (SGH / FPiAKE, 40 pkt MNiSW wg wykazu z 5.01.2024).
+- **Warunek przed wysyłką:** końcowe sprawdzenie aktualnych wytycznych redakcyjnych (*Edukacja* IBE), potwierdzenie braku opłat (zero-spend), sprawdzenie punktacji w PBN/POL-on oraz jawna zgoda autora na faktyczną wysyłkę.
