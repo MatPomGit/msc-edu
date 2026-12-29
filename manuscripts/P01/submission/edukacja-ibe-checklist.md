@@ -1,19 +1,19 @@
 # Lista kontrolna zgłoszenia MSC-EDU-P01 do kwartalnika *Edukacja* (IBE PIB)
 
-Data przygotowania: 2026-12-24. Status: `NOT_SUBMITTED` (pakiet roboczy, nie wysłano).
-Adres redakcji: `kwartalnik.edukacja@ibe.edu.pl`.
-Punkty MEiN/MNiSW: **40 pkt** (wykaz z 5.01.2024, do potwierdzenia w PBN/POL-on przed wysyłką).
-Model finansowy: Open Access **CC BY 4.0**, **0 zł** (brak opłat APC i zgłoszeniowych).
+Stan 29.12.2026: `NOT_SUBMITTED`, pakiet do odbioru autora. Adres redakcji: `kwartalnik.edukacja@ibe.edu.pl`. Wybrano czasopismo 24.12.2026 (40 pkt według wykazu z 5.01.2024; aktualną punktację i brak opłat potwierdzić przed wysyłką).
 
-## Bramki przed wysyłką
+## Odbiór techniczny
 
-- [x] Wybór czasopisma zatwierdzony przez właściciela (2026-12-24, `../journal-targets.md`).
-- [x] Brak opłat (zero-spend) zweryfikowany wg wytycznych *Edukacji* IBE PIB.
-- [x] Szacowana objętość `../main.tex`: **~8 835 słów** (mieści się w limicie do **10 000 słów** dla artykułu teoretyczno-empirycznego; przekracza limit 5 000 słów dla pojedynczego badania — uzasadnić w liście przewodnim).
-- [x] Tytuł i abstrakt PL/EN oraz słowa kluczowe obecne w `../main.tex` (sprawdzić, czy słów kluczowych jest dokładnie 3-6).
-- [ ] **Styl bibliografii APA 7:** `../main.tex` używa obecnie `\bibliographystyle{plainnat}` — przestawić na APA 7 przed eksportem wersji zgłoszeniowej.
-- [ ] **Anonimizacja (*double-blind review*):** przygotować osobną kopię manuskryptu bez `\author{Mateusz Pomianek}`, afiliacji i wskazujących autocytowań.
-- [ ] **Osobny plik z danymi autora:** uzupełnić `edukacja-ibe-author-info-template.md` (ORCID, e-mail, stopień, nota o autorze).
-- [ ] **List przewodni:** uzupełnić pola w `edukacja-ibe-cover-letter-pl.md`.
-- [ ] **Oświadczenie o oryginalności:** podpisać wymagany formularz redakcyjny IBE PIB (działanie autora).
-- [ ] **Końcowa zgoda autora na wysyłkę** i potwierdzenie aktualnej punktacji w PBN/POL-on.
+- [x] Artykuł metodologiczny z ilustracją na agregatach i symulacjach; 9404 słowa z bibliografią, bez tokenów OMML, poniżej typowego limitu 10 000 słów dla prac teoretycznych/empirycznych.
+- [x] Tytuł i ustrukturyzowane streszczenia PL/EN (119/149 słów, poniżej 250); pięć słów kluczowych w obu językach, zgodne z zakresem obu stron redakcji.
+- [x] Kopia Word z eksportem APA 7 (37 pozycji); zaktualizowano cztery daty dostępu i pisownię b.d. Bibliografia źródłowa pozostaje w `../references.bib`.
+- [x] Render 44 stron, 14 numerowanych równań jako OMML, poprawiono dwa błędy układu eksportu. Tabela i rysunek: osobne JPG 300 DPI; tabela w DOCX edytowalna.
+- [x] Wydzielono istniejącą notę autora; bezpośrednia identyfikacja i komentarze nie występują w kopii DOCX. Cytowania dokumentów uczelni zachowano ze względu na ich znaczenie naukowe.
+- [x] List przewodni jako roboczy wzór; załączniki w nim wyszczególniono.
+
+## Odbiór autora przed wysyłką
+
+- [ ] Sprawdzenie aktualnych warunków finansowych i punktacji, zgodności zakresu AI z [polityką redakcji](https://ibe.edu.pl/en/about-the-journal/ai-policy) oraz wymaganej informacji o rzeczywistym wykorzystaniu narzędzi. Polityka ogranicza zastosowania AI i wymaga niezależnego wkładu autora; sama techniczna poprawność pliku nie potwierdza kwalifikowalności. Wstrzymać wysyłkę do rozstrzygnięcia.
+- [ ] Weryfikacja dokumentu autora, zakresu anonimizacji (w tym cytowań instytucjonalnych), podpisanie oświadczenia redakcyjnego, potwierdzenie ostatecznej wersji i samodzielna wysyłka przez autora.
+
+[Wytyczne redakcyjne](https://www.ibe.edu.pl/pl/edukacja-dla-autorow/edukacja-wytyczne-dla-autorow) · [Zgłoszenia](https://ibe.edu.pl/pl/edukacja-dla-autorow/edukacja-zgloszenia). Szczegóły kontroli technicznej: [README.md](README.md).
