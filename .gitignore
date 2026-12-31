@@ -35,3 +35,11 @@ manuscripts/P01/main.fls
 manuscripts/P01/main.log
 manuscripts/P01/main.out
 manuscripts/P01/main.synctex.gz
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.gz
+*.aux
