@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the editable EDUKACJA manuscript and author sheet (Pandoc + python-docx)."""
 import argparse
+from datetime import date
 import json
 import re
 import shutil
@@ -17,6 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 PAPER = ROOT / "manuscripts/P01"
 NAME = "MSC-EDU-P01"
 NUMBERS = {"tab:construct-map": "1", "fig:study-workflow": "1"}
+MONTHS = ("stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca",
+          "lipca", "sierpnia", "września", "października", "listopada", "grudnia")
 
 
 def render(paper, figure, csl, out):
@@ -44,6 +47,8 @@ def render(paper, figure, csl, out):
         if v.get("t") == "Math" and v["c"][0]["t"] == "DisplayMath":
             count += 1
             r = re.sub(r"\\label\{[^}]+\}", "", v["c"][1]).strip()
+            # An extra alignment ampersand creates an empty OMML column.
+            r = r.replace("&&", r"&\quad ")
             v["c"][1] = r + rf"\qquad ({count})"
         elif v.get("t") == "Link":
             ident = v["c"][2][0].removeprefix("#")
@@ -81,6 +86,7 @@ def render(paper, figure, csl, out):
     file = out / f"{NAME}-Edukacja.docx"
     doc = Document(file)
     set_styles(doc)
+    normalize_export(doc, paper / "references.bib")
     for p in doc.paragraphs:
         if p.style and p.style.name == "Caption":
             p.paragraph_format.keep_with_next = True
@@ -97,9 +103,37 @@ def render(paper, figure, csl, out):
                         run.font.size = Pt(10)
     doc.core_properties.author = ""
     doc.core_properties.last_modified_by = ""
-    doc.core_properties.title = "Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego"
+    doc.core_properties.title = doc.paragraphs[0].text
     doc.core_properties.comments = ""
     doc.save(file)
+
+
+def normalize_export(doc, bibliography):
+    """Preserve Polish access dates and remove Pandoc longtable/OMML artifacts."""
+    access = {}
+    for entry in re.split(r"(?m)^@", bibliography.read_text(encoding="utf-8")):
+        url = re.search(r"url\s*=\s*\{([^}]+)\}", entry)
+        day = re.search(r"urldate\s*=\s*\{(\d{4}-\d{2}-\d{2})\}", entry)
+        if url and day:
+            access[url.group(1)] = date.fromisoformat(day.group(1))
+    for para in doc.paragraphs:
+        for run in para.runs:
+            if "b.d" in run.text:
+                run.text = re.sub(r"\bb\.d([a-z])?\b(?!\.)", lambda m: "b.d." + ("-" + m[1] if m[1] else ""), run.text)
+        if para.style.name == "Bibliography":
+            for link in para._p.xpath("./w:hyperlink"):
+                rel = link.get(qn("r:id"))
+                url = doc.part.rels[rel].target_ref if rel else None
+                if url in access:
+                    day = access[url]
+                    run = para.add_run(f"Pobrane {day.day} {MONTHS[day.month - 1]} {day.year} r. z: ")
+                    link.addprevious(run._r)
+    for table in doc.tables:
+        header = [cell.text for cell in table.rows[0].cells]
+        for row in list(table.rows)[1:]:
+            values = [cell.text for cell in row.cells]
+            if not any(values) or values == header:
+                row._tr.getparent().remove(row._tr)
 
 
 def set_styles(doc):

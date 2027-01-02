@@ -13,6 +13,14 @@ Pliki Word są pochodnymi źródła ../main.tex i bibliografii ../references.bib
 
 Adres zgłoszeń: kwartalnik.edukacja@ibe.edu.pl. Przed wysyłką autor podpisuje oficjalne oświadczenie i potwierdza oryginalność, status wcześniejszego udostępnienia, brak równoległego zgłoszenia i ewentualne deklaracje. Autor sprawdza też, czy rzeczywisty zakres wykorzystania AI mieści się w [polityce czasopisma](https://ibe.edu.pl/en/about-the-journal/ai-policy), i zatwierdza deklarację w tekście. Deklaracja powinna wskazać narzędzie, cel i zakres użycia. Nie należy ograniczać opisu do korekty języka, jeśli AI pomagała także opracować treść. W razie wątpliwości co do kwalifikowalności nie wysyłać pakietu przed wyjaśnieniem. Obecny manuskrypt zawiera informację o dostępności danych, ale nie deklarację AI. Nie dołączono podpisanego oświadczenia ani nie przeprowadzono wysyłki.
 
+## Aktualizacja redakcyjna (2 stycznia 2027 r.)
+
+Tekst źródłowy po redakcji językowej i nowy anonimowy eksport DOCX są zgodne z aktualnym `main.tex` (tytuł „Kiedy miara zastępuje cel?”). Eksport: 31 stron, 5744 słowa z bibliografią, bez tokenów OMML, streszczenia 119 i 156 słów z nagłówkami; 37 pozycji bibliograficznych, 13 numerowanych równań, 124 obiekty OMML, jedna edytowalna tabela z sześcioma wierszami danych i jeden rysunek. Zachowano cytowania, równania, treść tabeli i wyniki liczbowe. Ponowny eksport używa tego samego stylu APA 7 (SHA-256 podany poniżej), automatycznie usuwa powtórzenie nagłówka i pustą kolumnę równania oraz przywraca lokalne oznaczenia b.d. i daty pobrania ze źródła BibTeX. Nie zmieniano noty autora ani ilustracji. Tytuł noty autora wymaga uzgodnienia z aktualnym tytułem manuskryptu przed zgłoszeniem.
+
+PDF źródłowy zbudowano za pomocą Tectonic (22 strony); pozostały cztery ostrzeżenia nadmiernej szerokości wiersza, maks. 12,26 pt, bez ucięcia treści w podglądzie.
+
+Status: `NOT_SUBMITTED`. Przed wysyłką autor musi potwierdzić ostateczny tekst oraz rzeczywisty zakres użycia AI zgodnie z polityką redakcji. Poniższe dane z 29 grudnia są zapisem historycznym.
+
 ## Kontrola wersji (29 grudnia 2026 r.)
 Odbiór techniczny przygotowanego DOCX: 44 strony po renderowaniu, 9404 słowa tekstowe (wszystkie akapity i komórki, łącznie z bibliografią, bez tokenów OMML), 119 i 149 słów w streszczeniach PL/EN oraz po pięć słów kluczowych. Bibliografia zawiera 37 pozycji. Zachowano 172 obiekty OMML, w tym 14 numerowanych równań, jedną edytowalną tabelę (nagłówek i sześć wierszy danych) oraz rysunek. Oba JPG mają 300 DPI. Poprawiono powtórzony nagłówek tabeli i pustą kolumnę równania (10); w czterech źródłach bez daty dopisano datę odczytu i poprawiono oznaczenia b.d. w cytowaniach. Daty wprowadzono również do kanonicznej bibliografii. Wszystkie 44 strony porównano z wcześniejszym renderem, 9 zmienionych stron sprawdzono w pełnym rozmiarze.
 
