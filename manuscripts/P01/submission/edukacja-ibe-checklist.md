@@ -4,12 +4,13 @@ Stan 02.01.2027: `NOT_SUBMITTED`, pakiet do odbioru autora. Adres redakcji: `kwa
 
 ## Odbiór techniczny
 
-- [x] Artykuł metodologiczny z ilustracją na agregatach i symulacjach; 6834 słowa z bibliografią, bez tokenów OMML, poniżej typowego limitu 10 000 słów dla prac teoretycznych/empirycznych.
+- [x] Artykuł metodologiczny z ilustracją na agregatach i symulacjach; 6987 słowa z bibliografią, bez tokenów OMML, poniżej typowego limitu 10 000 słów dla prac teoretycznych/empirycznych.
 - [x] Tytuł i ustrukturyzowane streszczenia PL/EN (119/156 słów, poniżej 250); pięć słów kluczowych w obu językach, zgodne z zakresem obu stron redakcji.
 - [x] Kopia Word z eksportem APA 7 (37 pozycji); zaktualizowano cztery daty dostępu i pisownię b.d. Bibliografia źródłowa pozostaje w `../references.bib`.
-- [x] Render 35 stron, 13 numerowanych równań jako OMML, poprawiono dwa błędy układu eksportu. Tabela i rysunek: osobne JPG 300 DPI; tabela w DOCX edytowalna.
+- [x] Render 36 stron, 13 numerowanych równań jako OMML, poprawiono dwa błędy układu eksportu. Tabela i rysunek: osobne JPG 300 DPI; tabela w DOCX edytowalna.
 - [x] Uzgodniono tytuł w istniejącej nocie autora ze źródłem LaTeX; bezpośrednia identyfikacja i komentarze nie występują w kopii DOCX. Cytowania dokumentów uczelni zachowano ze względu na ich znaczenie naukowe.
 - [x] Przywrócono objaśnienia metodologiczne i rozdzielono regułę trzech od odzysku parametru retencji; tytuł i podpis rysunku sprawdzono w testach regresji.
+- [x] Doprecyzowano definicje wskaźników ankietowych, modelu retencji oraz Bias i RMSE; pięć testów regresji eksportu zakończonych pomyślnie.
 - [x] List przewodni jako roboczy wzór; załączniki w nim wyszczególniono.
 
 ## Odbiór autora przed wysyłką

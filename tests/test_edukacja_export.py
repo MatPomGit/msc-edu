@@ -41,6 +41,37 @@ class EdukacjaExportTests(unittest.TestCase):
         caption = normalized(re.search(r"\\caption\{([^{}]+)\}", figure).group(1))
         self.assertIn("Rysunek 1. " + caption, paragraphs(self.manuscript))
 
+    def test_survey_denominators(self):
+        # The response distribution and the response rate have different denominators.
+        source = self.source
+        self.assertIn(r"p_{jg}=\frac{n_{jg}}{n_{j,\mathrm{odp}}}", source)
+        self.assertIn(r"r_j=\frac{n_{j,\mathrm{odp}}}{n_{j,\mathrm{upr}}}", source)
+        survey = next(p for p in self.manuscript.findall(".//w:p", NS)
+                      if "liczbę wszystkich osób uprawnionych" in "".join(p.itertext()))
+        fractions = [
+            (normalized("".join(f.find("m:num", NS).itertext())),
+             normalized("".join(f.find("m:den", NS).itertext())))
+            for f in survey.findall(".//m:f", NS)
+        ]
+        self.assertIn(("njg", "nj,odp"), fractions)
+        self.assertIn(("nj,odp", "nj,upr"), fractions)
+        self.assertIn("Przy zerowym mianowniku", "".join(survey.itertext()))
+
+    def test_retention_and_error_definitions(self):
+        text = " ".join(paragraphs(self.manuscript))
+        self.assertIn("wycentrowane względem zera", text)
+        self.assertIn("jednostkę odniesienia", text)
+        self.assertIn("niezależnego odniesienia", text)
+        self.assertIn("Obie miary mają jednostkę wspólnej skali", text)
+        math = ["".join(el.itertext()) for el in self.manuscript.findall(".//m:oMath", NS)]
+        bias = next(el for el in self.manuscript.findall(".//m:oMath", NS)
+                    if "Bias" in "".join(el.itertext()))
+        rmse = next(el for el in self.manuscript.findall(".//m:oMath", NS)
+                    if "RMSE" in "".join(el.itertext()) and el.find(".//m:rad", NS) is not None)
+        self.assertIsNotNone(bias.find(".//m:f", NS))
+        self.assertIsNotNone(rmse.find(".//m:rad", NS))
+        self.assertTrue(any("href>0" in x for x in math))
+
     def test_equations_and_anonymization(self):
         expected = len(re.findall(r"\\begin\{equation\}", self.source))
         self.assertEqual(expected, len(self.manuscript.findall(".//m:oMathPara", NS)))
