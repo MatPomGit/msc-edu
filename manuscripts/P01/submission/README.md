@@ -13,6 +13,24 @@ Pliki Word są pochodnymi źródła ../main.tex i bibliografii ../references.bib
 
 Adres zgłoszeń: kwartalnik.edukacja@ibe.edu.pl. Przed wysyłką autor podpisuje oficjalne oświadczenie i potwierdza oryginalność, status wcześniejszego udostępnienia, brak równoległego zgłoszenia i ewentualne deklaracje. Autor sprawdza też, czy rzeczywisty zakres wykorzystania AI mieści się w [polityce czasopisma](https://ibe.edu.pl/en/about-the-journal/ai-policy), i zatwierdza deklarację w tekście. Deklaracja powinna wskazać narzędzie, cel i zakres użycia. Nie należy ograniczać opisu do korekty języka, jeśli AI pomagała także opracować treść. W razie wątpliwości co do kwalifikowalności nie wysyłać pakietu przed wyjaśnieniem. Obecny manuskrypt zawiera informację o dostępności danych, ale nie deklarację AI. Nie dołączono podpisanego oświadczenia ani nie przeprowadzono wysyłki.
 
+## Aktualizacja definicji metodologicznych E3.3 (2 stycznia 2027 r.)
+
+Po niezależnej recenzji E3.2 uzupełniono definicje udziału odpowiedzi i odsetka odpowiedzi uprawnionych osób, w tym mianowniki i przypadek zerowego mianownika; doprecyzowano jednostkę odniesienia i centrowanie efektów w modelu retencji oraz definicje Bias i RMSE na wspólnym zbiorze poprawnych par. Zachowano wszystkie 13 numerowanych równań, bibliografię, dane, kod symulacji i wyniki.
+
+Aktualny anonimowy DOCX: 36 stron, 6987 słów z bibliografią (bez tokenów OMML), 151 obiektów OMML, 13 równań numerowanych, 37 pozycji bibliograficznych, jedna tabela edytowalna i jeden rysunek. PDF: 25 stron. Eksport wykonano dotychczasowym generatorem, Pandoc 3.1.11.1 oraz stylem APA 7 o niezmienionym skrócie SHA-256. Budowa PDF Tectonic 0.17.0: trzy takie same ostrzeżenia nadmiernej szerokości wiersza jak w E3.1. Pięć testów regresji eksportu zakończyło się pomyślnie, w tym dwa nowe sprawdzające definicje i formuły. Nota autora pozostała niezmieniona.
+
+Status: `NOT_SUBMITTED`. Przed scaleniem konieczna niezależna weryfikacja nowego HEAD; przed wysyłką nadal wymagane jest rozstrzygnięcie polityki AI i potwierdzenie autora. E3.1 i kontrola z 29 grudnia poniżej są zapisami historycznymi.
+
+## Aktualizacja redakcyjno-metodologiczna E3.1 (historyczna) (2 stycznia 2027 r.)
+
+Recenzja [PR #25](https://github.com/MatPomGit/msc-edu/pull/25) ujawniła, że starszy Word (9404 słowa) zawierał objaśnienia, których brakowało w kanonicznym LaTeX. Po redakcji pierwszy eksport miał 5744 słowa. Przywrócono w źródle istotne informacje o operacjonalizacji, założeniach i ograniczeniach, algorytmie rankingu ELA, regule wyboru, mechanizmie braków, wagach, kosztach, odzysku parametru retencji oraz zakresie reguły trzech. Nie przywracano mechanicznie całej rozwleklejszej wersji ani nie zmieniano modelu, danych, protokołu, bibliografii lub zapisanych wyników.
+
+Anonimowy DOCX w E3.1: 35 stron, 6834 słowa z bibliografią (bez tokenów OMML), streszczenia 119 i 156 słów z nagłówkami; 37 pozycji bibliograficznych, 13 numerowanych równań, 133 obiekty OMML, jedna edytowalna tabela z sześcioma wierszami danych i jeden rysunek. Tytuł noty autora i właściwości głównego DOCX pochodzą z tego samego tytułu źródłowego, podpis rysunku zachowuje treść podpisu LaTeX. Zmieniono tylko tytuł noty, a pozostałe dane autora pozostawiono bez zmian. Generator zachowuje naprawę powtórzonego nagłówka, pustej kolumny równania i polskich dat dostępu. Użyto tego samego stylu APA 7 (SHA-256 podany poniżej).
+
+PDF źródłowy: 24 strony; budowa Tectonic 0.17.0, trzy ostrzeżenia nadmiernej szerokości wiersza, maks. 12,26 pt. Podgląd wszystkich stron obu eksportów oraz kontrola tytułu, podpisu i struktury DOCX nie wykazały ucięć. Trzy testy regresji eksportu kontrolują zgodność tytułów, podpisu i równań oraz podstawową anonimizację. Symulacja E1.6 w recenzji E3.0 została odtworzona bajtowo; E3.1 nie zmienia skryptu ani wyników. Dane ELA nie zostały ponownie przeliczone.
+
+Status: `NOT_SUBMITTED`. Przed scaleniem potrzebna niezależna weryfikacja poprawionego HEAD; przed wysyłką autor potwierdza tekst, zakres użycia AI oraz kwalifikowalność zgodnie z polityką redakcji (PR #24). Dane z 29 grudnia poniżej są zapisem historycznym.
+
 ## Kontrola wersji (29 grudnia 2026 r.)
 Odbiór techniczny przygotowanego DOCX: 44 strony po renderowaniu, 9404 słowa tekstowe (wszystkie akapity i komórki, łącznie z bibliografią, bez tokenów OMML), 119 i 149 słów w streszczeniach PL/EN oraz po pięć słów kluczowych. Bibliografia zawiera 37 pozycji. Zachowano 172 obiekty OMML, w tym 14 numerowanych równań, jedną edytowalną tabelę (nagłówek i sześć wierszy danych) oraz rysunek. Oba JPG mają 300 DPI. Poprawiono powtórzony nagłówek tabeli i pustą kolumnę równania (10); w czterech źródłach bez daty dopisano datę odczytu i poprawiono oznaczenia b.d. w cytowaniach. Daty wprowadzono również do kanonicznej bibliografii. Wszystkie 44 strony porównano z wcześniejszym renderem, 9 zmienionych stron sprawdzono w pełnym rozmiarze.
 

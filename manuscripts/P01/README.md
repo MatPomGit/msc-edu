@@ -1,4 +1,4 @@
-# MSC-EDU-P01: Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego
+# MSC-EDU-P01: Kiedy miara zastępuje cel? Metrologiczny model oceny kształcenia akademickiego
 
 **Status:** concept. **Język:** polski. **Właściciel naukowy:** Mateusz Pomianek. **Dane:** NOT_COLLECTED.
 

@@ -18,7 +18,7 @@ Opracowywana metoda ma wskazywać, kiedy regułę warto zachować, ograniczyć d
 
 | ID | Tytuł roboczy | Stan | Źródło |
 | --- | --- | --- | --- |
-| P01 | Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego | concept | [manuscripts/P01/README.md](manuscripts/P01/README.md) |
+| P01 | Kiedy miara zastępuje cel? Metrologiczny model oceny kształcenia akademickiego | concept | [manuscripts/P01/README.md](manuscripts/P01/README.md) |
 
 ## Badanie i reprodukowalność
 
