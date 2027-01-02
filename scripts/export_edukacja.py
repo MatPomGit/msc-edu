@@ -63,8 +63,6 @@ def render(paper, figure, csl, out):
             v["c"][1][1][0]["c"][0:0] = [{"t":"Str","c":"Tabela 1."},{"t":"Space"}]
         elif v.get("t") == "Figure" and v["c"][0][0] == "fig:study-workflow":
             v["c"][1][1][0]["c"][0:0] = [{"t":"Str","c":"Rysunek 1."},{"t":"Space"}]
-            v["c"][1][1][0]["c"] = [
-                {"t":"Str","c":"Rysunek 1. Schemat planowanego porównania reguł z niezależnym odniesieniem."}]
             img = {"t": "Image", "c": [["", [], [["width", "85%"]]], [],
                                         [str(figure.resolve()), "Schemat procedury"]]}
             v["c"][2] = [{"t": "Plain", "c": [img]}]
@@ -106,6 +104,7 @@ def render(paper, figure, csl, out):
     doc.core_properties.title = doc.paragraphs[0].text
     doc.core_properties.comments = ""
     doc.save(file)
+    return doc.core_properties.title
 
 
 def normalize_export(doc, bibliography):
@@ -161,11 +160,11 @@ def set_styles(doc):
         doc.styles[name].font.color.rgb = RGBColor.from_string("000000")
 
 
-def author(out):
+def author(out, title):
     doc = Document()
     set_styles(doc)
     doc.add_heading("Dane autora i nota biograficzna", 0)
-    doc.add_paragraph("Artykuł: Kiedy miernik zastępuje cel? Metrologiczny model oceny kształcenia akademickiego")
+    doc.add_paragraph(f"Artykuł: {title}")
     doc.add_paragraph("Autor i adresat korespondencji: dr inż. Mateusz Pomianek")
     doc.add_paragraph("Afiliacja: Katedra Informatyki i Automatyki, Politechnika Rzeszowska im. Ignacego Łukasiewicza")
     doc.add_paragraph("Adres instytucji: al. Powstańców Warszawy 12, 35-959 Rzeszów, Polska")
@@ -183,8 +182,8 @@ def main():
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    render(PAPER, args.figure.resolve(), args.csl.resolve(), args.out.resolve())
-    author(args.out)
+    title = render(PAPER, args.figure.resolve(), args.csl.resolve(), args.out.resolve())
+    author(args.out, title)
     figure_out = args.out / "Rysunek-1.png"
     if args.figure.resolve() != figure_out.resolve():
         shutil.copyfile(args.figure, figure_out)
