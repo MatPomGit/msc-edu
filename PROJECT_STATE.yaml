@@ -4,7 +4,7 @@ project_id: msc-edu
 repository_type: manuscript
 programme: unassigned
 scientific_owner: Mateusz Pomianek
-updated: 2026-12-18
+updated: 2027-01-02
 research_phase: concept
 ethics_status: not_assessed
 preregistration_status: not_registered
@@ -29,4 +29,4 @@ publication_tracks:
     doi: null
     preprint: null
 known_blockers: []
-next_action: verify_author_declarations_and_submit_to_ibe_edukacja
+next_action: resolve_ai_policy_eligibility_and_verify_author_declarations
